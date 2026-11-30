@@ -1,6 +1,151 @@
 {
   "version": 1,
-  "updated_at": "2026-11-23T05:56:22Z",
+  "updated_at": "2026-11-30T10:47:37Z",
   "max_retry_weeks": 2,
-  "entries": []
+  "entries": [
+    {
+      "arxiv_id": "2611.28732",
+      "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
+      "published_date": "2026-11-25",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.30728",
+      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+      "published_date": "2026-11-23",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.32445",
+      "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
+      "published_date": "2026-11-24",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.32786",
+      "title": "Simulator-as-Proxy World Model for Robot Manipulation",
+      "published_date": "2026-11-24",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.33457",
+      "title": "Playfulness as Feedback for Agentic Game Development",
+      "published_date": "2026-11-24",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.34290",
+      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+      "published_date": "2026-11-25",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.34693",
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "published_date": "2026-11-25",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.34813",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "published_date": "2026-11-25",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.35375",
+      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "published_date": "2026-11-26",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.35700",
+      "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+      "published_date": "2026-11-26",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.35735",
+      "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+      "published_date": "2026-11-26",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.35782",
+      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+      "published_date": "2026-11-26",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.36565",
+      "title": "ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?",
+      "published_date": "2026-11-26",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.37359",
+      "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+      "published_date": "2026-11-27",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.37387",
+      "title": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents",
+      "published_date": "2026-11-27",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2611.37846",
+      "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+      "published_date": "2026-11-27",
+      "first_seen_at": "2026-11-30T10:47:37Z",
+      "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    }
+  ]
 }

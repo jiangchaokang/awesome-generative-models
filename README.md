@@ -7,7 +7,7 @@
 **A self-healing, verified weekly catalog of generative models**  
 Image · Video · 3D Assets · 3D Scenes · 4D Worlds
 
-![Papers: 207](https://img.shields.io/static/v1?label=Papers&message=207&color=2563EB&style=flat-square&labelColor=111827&logo=googlescholar) ![Open Source: 52](https://img.shields.io/static/v1?label=Open+Source&message=52&color=16A34A&style=flat-square&labelColor=111827&logo=opensourceinitiative) ![Updated: 2026-11-22](https://img.shields.io/static/v1?label=Updated&message=2026-11-22&color=0EA5E9&style=flat-square&labelColor=111827&logo=githubactions) [![GitHub Stars](https://img.shields.io/github/stars/jiangchaokang/awesome-generative-models?style=flat-square&labelColor=111827&color=F59E0B)](https://github.com/jiangchaokang/awesome-generative-models/stargazers) [![License: MIT](https://img.shields.io/static/v1?label=License&message=MIT&color=0F766E&style=flat-square&labelColor=111827)](LICENSE)
+![Papers: 207](https://img.shields.io/static/v1?label=Papers&message=207&color=2563EB&style=flat-square&labelColor=111827&logo=googlescholar) ![Open Source: 52](https://img.shields.io/static/v1?label=Open+Source&message=52&color=16A34A&style=flat-square&labelColor=111827&logo=opensourceinitiative) ![Updated: 2026-11-29](https://img.shields.io/static/v1?label=Updated&message=2026-11-29&color=0EA5E9&style=flat-square&labelColor=111827&logo=githubactions) [![GitHub Stars](https://img.shields.io/github/stars/jiangchaokang/awesome-generative-models?style=flat-square&labelColor=111827&color=F59E0B)](https://github.com/jiangchaokang/awesome-generative-models/stargazers) [![License: MIT](https://img.shields.io/static/v1?label=License&message=MIT&color=0F766E&style=flat-square&labelColor=111827)](LICENSE)
 
 [🧭 Tracks](#-browse-by-track) · [🏢 Organizations](#-browse-by-organization) · [🏷️ Topics](#-browse-by-topic) · [📅 Weekly Archive](weekly/README.md) · [🏛️ Hall of Fame](weekly/hall-of-fame.md) · [📖 Surveys](#-recommended-surveys) · [🤝 Contribute](CONTRIBUTING.md)
 
@@ -16,14 +16,14 @@ Image · Video · 3D Assets · 3D Scenes · 4D Worlds
 ---
 
 <!-- WEEKLY:START -->
-## 🔥 This Week's Top Picks · 2026-W47 (2026-11-16 → 2026-11-22)
-> Updated 2026-11-23 05:56:22 UTC · Score ≥ 75 · [How we select](docs/SELECTION.md) · [Past weeks](weekly/README.md) · [Full issue](weekly/2026-W47.md)
+## 🔥 This Week's Top Picks · 2026-W48 (2026-11-23 → 2026-11-29)
+> Updated 2026-11-30 10:47:37 UTC · Score ≥ 75 · [How we select](docs/SELECTION.md) · [Past weeks](weekly/README.md) · [Full issue](weekly/2026-W48.md)
 
-**No qualifying Top Picks (≥ 75) for 2026-W47.**
+**No qualifying Top Picks (≥ 75) for 2026-W48.**
 
-> Evaluated 12 candidate(s) in 2026-11-16..2026-11-22 UTC; 0 passed hard gates H1-H8, 0 pending affiliation verification. No candidate cleared the ≥75 Top Pick threshold; tracks are not padded.
+> Evaluated 137 candidate(s) in 2026-11-23..2026-11-29 UTC; 0 passed hard gates H1-H8, 16 pending affiliation verification. No candidate cleared the ≥75 Top Pick threshold; tracks are not padded.
 
-See [Weekly Archive](weekly/README.md) and [Hall of Fame](weekly/hall-of-fame.md).
+See previous issue: [2026-W47](weekly/2026-W47.md) · [All past weeks](weekly/README.md)
 <!-- WEEKLY:END -->
 
 ---

@@ -1,6 +1,6 @@
 {
   "blocking_errors": 2,
-  "commit": "5f8914e343fd014f155e4a30120257f6d1ae4565",
+  "commit": "42fa426587aa5772d357fedb2c553ad9a5ddcf21",
   "findings": [
     {
       "code": "semantic.paper_mismatch",
@@ -69,7 +69,7 @@
       "severity": "notice"
     }
   ],
-  "generated_at": "2026-11-25 13:57:15 UTC",
+  "generated_at": "2026-12-03 03:30:25 UTC",
   "mode": "deep",
   "notices": 3,
   "records_checked": 207,

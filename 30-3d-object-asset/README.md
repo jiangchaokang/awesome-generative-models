@@ -33,7 +33,7 @@ Reusable 3D object / asset / avatar
 
 > Targets modular assets directly with autoregressive generation over part-aware structures.
 
-[![Paper: arXiv](https://img.shields.io/static/v1?label=Paper&message=arXiv&color=B31B1B&style=flat-square&labelColor=111827&logo=arxiv)](https://arxiv.org/abs/2602.12100) [![Code: GitHub ★ 41](https://img.shields.io/static/v1?label=Code&message=GitHub+%E2%98%85+41&color=181717&style=flat-square&labelColor=111827&logo=github)](https://github.com/Advocate99/AssetFormer)
+[![Paper: arXiv](https://img.shields.io/static/v1?label=Paper&message=arXiv&color=B31B1B&style=flat-square&labelColor=111827&logo=arxiv)](https://arxiv.org/abs/2602.12100) [![Code: GitHub ★ 40](https://img.shields.io/static/v1?label=Code&message=GitHub+%E2%98%85+40&color=181717&style=flat-square&labelColor=111827&logo=github)](https://github.com/Advocate99/AssetFormer)
 
 #### 🌟 [DreamPartGen: Semantically Grounded Part-Level 3D Generation via Collaborative Latent Denoising](https://arxiv.org/abs/2603.19216)
 
@@ -84,18 +84,18 @@ Reusable 3D object / asset / avatar
 | Title | Venue | What it does | Links |
 |:--|:--|:--|:--|
 | ⚪ **[Fuse3D: Generating 3D Assets Controlled by Multi-Image Fusion](https://arxiv.org/abs/2602.17040)** | arXiv 2026 | A multi-image control framework for generating one fused 3D asset with region-level… | [📄 arXiv](https://arxiv.org/abs/2602.17040) · [🌐 Project](https://jinnmnm.github.io/Fuse3d.github.io/) |
-| 🟢 **[TripoSR: Fast 3D Object Reconstruction from a Single Image](https://arxiv.org/abs/2403.02151)** | arXiv 2024 · since 2025 | A fast feed-forward single-image 3D reconstruction model that remained actively used in… | [📄 arXiv](https://arxiv.org/abs/2403.02151) · [💻 Code ★7.5k](https://github.com/VAST-AI-Research/TripoSR) |
+| 🟢 **[TripoSR: Fast 3D Object Reconstruction from a Single Image](https://arxiv.org/abs/2403.02151)** | arXiv 2024 · since 2025 | A fast feed-forward single-image 3D reconstruction model that remained actively used in… | [📄 arXiv](https://arxiv.org/abs/2403.02151) · [💻 Code ★7.6k](https://github.com/VAST-AI-Research/TripoSR) |
 | 🟢 **[InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models](https://arxiv.org/abs/2404.07191)** | arXiv 2024 · since 2025 | A highly practical single-image mesh generator that continued to be heavily used in 2025… | [📄 arXiv](https://arxiv.org/abs/2404.07191) · [💻 Code ★4.6k](https://github.com/TencentARC/InstantMesh) |
 | 🟢 **[Hunyuan3D 2.1: From Images to High-Fidelity 3D Assets with Production-Ready PBR Material](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1)** | Technical Report 2025 | Hunyuan3D 2.1 upgrades the Hunyuan 3D asset stack with production-ready PBR material… | [💻 Code ★4.6k](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) |
 | 🟢 **[Unique3D: High-Quality and Efficient 3D Mesh Generation from a Single Image](https://arxiv.org/abs/2405.20343)** | arXiv 2024 · since 2025 | A strong multi-level diffusion image-to-3D mesh baseline that stayed active in 2025 open… | [📄 arXiv](https://arxiv.org/abs/2405.20343) · [💻 Code ★3.6k](https://github.com/AiuniAI/Unique3D) |
-| 🟢 **[Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention](https://arxiv.org/abs/2405.11616)** | NeurIPS 2024 · since 2025 | A multiview generation model that remained relevant in 2025 for single-image 3D asset… | [📄 arXiv](https://arxiv.org/abs/2405.11616) · [💻 Code ★648](https://github.com/pengHTYX/Era3D) |
+| 🟢 **[Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention](https://arxiv.org/abs/2405.11616)** | NeurIPS 2024 · since 2025 | A multiview generation model that remained relevant in 2025 for single-image 3D asset… | [📄 arXiv](https://arxiv.org/abs/2405.11616) · [💻 Code ★650](https://github.com/pengHTYX/Era3D) |
 | ⚪ **[RGB2Point: 3D Point Cloud Generation from Single RGB Images](https://arxiv.org/abs/2407.14979)** | ACM MM 2024 · since 2025 | A transformer-based single-image point-cloud generator that stayed useful in 2025 as a… | [📄 arXiv](https://arxiv.org/abs/2407.14979) |
 
 ### [text-to-3d](text-to-3d.md) · 3
 
 | Title | Venue | What it does | Links |
 |:--|:--|:--|:--|
-| 🟢 **[AssetFormer: Modular 3D Assets Generation with Autoregressive Transformer](https://arxiv.org/abs/2602.12100)** | arXiv 2026 | Targets modular assets directly with autoregressive generation over part-aware structures. | [📄 arXiv](https://arxiv.org/abs/2602.12100) · [💻 Code ★41](https://github.com/Advocate99/AssetFormer) |
+| 🟢 **[AssetFormer: Modular 3D Assets Generation with Autoregressive Transformer](https://arxiv.org/abs/2602.12100)** | arXiv 2026 | Targets modular assets directly with autoregressive generation over part-aware structures. | [📄 arXiv](https://arxiv.org/abs/2602.12100) · [💻 Code ★40](https://github.com/Advocate99/AssetFormer) |
 | ⚪ **[Text-Image Conditioned 3D Generation](https://arxiv.org/abs/2603.21295)** | arXiv 2026 | A joint text-and-image conditioned 3D generation framework aimed at stronger… | [📄 arXiv](https://arxiv.org/abs/2603.21295) |
 | 🟢 **[ITS3D: Inference-Time Scaling for Text-Guided 3D Diffusion Models](https://arxiv.org/abs/2511.22456)** | arXiv 2025 | Brings inference-time scaling into text-guided 3D diffusion to improve asset quality at… | [📄 arXiv](https://arxiv.org/abs/2511.22456) · [💻 Code ★12](https://github.com/ZhenglinZhou/ITS3D) |
 

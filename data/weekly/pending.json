@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T10:47:37Z",
+  "updated_at": "2026-12-07T10:44:30Z",
   "max_retry_weeks": 2,
   "entries": [
     {
@@ -144,6 +144,195 @@
       "published_date": "2026-11-27",
       "first_seen_at": "2026-11-30T10:47:37Z",
       "last_checked_at": "2026-11-30T10:47:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.01730",
+      "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
+      "published_date": "2026-12-01",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.02329",
+      "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.03691",
+      "title": "EventWorld: Forecasting Future Geometry from Events Alone",
+      "published_date": "2026-12-02",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.03822",
+      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+      "published_date": "2026-12-02",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.04759",
+      "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.04946",
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.05086",
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.05501",
+      "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.05524",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.05610",
+      "title": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.05986",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.06298",
+      "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.06302",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.06310",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.06312",
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.06314",
+      "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.06318",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "published_date": "2026-12-03",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.06903",
+      "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+      "published_date": "2026-12-04",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.07628",
+      "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+      "published_date": "2026-12-04",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.07890",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "published_date": "2026-12-04",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.07941",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "published_date": "2026-12-04",
+      "first_seen_at": "2026-12-07T10:44:30Z",
+      "last_checked_at": "2026-12-07T10:44:30Z",
       "retries": 0,
       "reason_code": "H4_AFFILIATION_UNVERIFIED"
     }

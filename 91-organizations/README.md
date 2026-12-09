@@ -12,7 +12,9 @@
 | [Alibaba](alibaba.md) | **1** |
 | [Alibaba Wan](alibaba-wan.md) | **1** |
 | [Black Forest Labs](black-forest-labs.md) | **1** |
+| [Boston College](boston-college.md) | **1** |
 | [ByteDance](bytedance.md) | **1** |
+| [HKUST](hkust.md) | **1** |
 | [Independent](independent.md) | **1** |
 | [Microsoft Research](microsoft-research.md) | **1** |
 | [NUS](nus.md) | **1** |
@@ -21,4 +23,5 @@
 | [StepFun](stepfun.md) | **1** |
 | [Tencent ARC](tencent-arc.md) | **1** |
 | [THUDM](thudm.md) | **1** |
+| [University of Toronto](university-of-toronto.md) | **1** |
 | [Waymo](waymo.md) | **1** |

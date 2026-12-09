@@ -1,8 +1,8 @@
 # Validation Report — Deep
 
 - Status: **FAIL**
-- Generated: `2026-12-03 03:30:25 UTC`
-- Commit: `42fa426587aa`
+- Generated: `2026-12-09 17:41:02 UTC`
+- Commit: `c32796c1ca9d`
 - Records checked: **207**
 - Blocking errors: **2**
 - Warnings: **6**
@@ -35,54 +35,54 @@
 
 | Repository | Stars | Last push | Archived | License |
 |:--|--:|:--|:--:|:--|
-| `black-forest-labs/flux` | 26093 | 2025-07-31 | No | Apache-2.0 |
-| `Wan-Video/Wan2.1` | 17551 | 2026-03-05 | No | Apache-2.0 |
-| `Tencent-Hunyuan/Hunyuan3D-2` | 15647 | 2025-10-28 | No | NOASSERTION |
-| `microsoft/TRELLIS` | 14444 | 2026-10-27 | No | MIT |
-| `zai-org/CogVideo` | 13246 | 2025-11-04 | No | Apache-2.0 |
-| `Tencent-Hunyuan/HunyuanVideo` | 12867 | 2026-10-08 | No | NOASSERTION |
-| `NVIDIA/cosmos` | 12526 | 2026-12-03 | No | NOASSERTION |
-| `NVlabs/Sana` | 9954 | 2026-12-01 | No | Apache-2.0 |
-| `QwenLM/Qwen-Image` | 8513 | 2026-02-10 | No | Apache-2.0 |
-| `VAST-AI-Research/TripoSR` | 7553 | 2026-06-04 | No | MIT |
-| `TencentARC/InstantMesh` | 4635 | 2025-01-03 | No | Apache-2.0 |
-| `Tencent-Hunyuan/HunyuanVideo-1.5` | 4628 | 2026-04-10 | No | NOASSERTION |
-| `Tencent-Hunyuan/Hunyuan3D-2.1` | 4616 | 2025-10-17 | No | NOASSERTION |
-| `ali-vilab/VACE` | 4084 | 2025-10-17 | No | Apache-2.0 |
-| `AiuniAI/Unique3D` | 3599 | 2025-07-17 | No | MIT |
-| `Tencent-Hunyuan/HunyuanImage-3.0` | 3314 | 2026-06-23 | No | NOASSERTION |
+| `black-forest-labs/flux` | 26100 | 2025-07-31 | No | Apache-2.0 |
+| `Wan-Video/Wan2.1` | 17595 | 2026-03-05 | No | Apache-2.0 |
+| `Tencent-Hunyuan/Hunyuan3D-2` | 15728 | 2025-10-28 | No | NOASSERTION |
+| `microsoft/TRELLIS` | 14521 | 2026-10-27 | No | MIT |
+| `zai-org/CogVideo` | 13257 | 2025-11-04 | No | Apache-2.0 |
+| `Tencent-Hunyuan/HunyuanVideo` | 12886 | 2026-10-08 | No | NOASSERTION |
+| `NVIDIA/cosmos` | 12577 | 2026-12-09 | No | NOASSERTION |
+| `NVlabs/Sana` | 10010 | 2026-12-09 | No | Apache-2.0 |
+| `QwenLM/Qwen-Image` | 8531 | 2026-02-10 | No | Apache-2.0 |
+| `VAST-AI-Research/TripoSR` | 7633 | 2026-06-04 | No | MIT |
+| `Tencent-Hunyuan/Hunyuan3D-2.1` | 4694 | 2025-10-17 | No | NOASSERTION |
+| `TencentARC/InstantMesh` | 4640 | 2025-01-03 | No | Apache-2.0 |
+| `Tencent-Hunyuan/HunyuanVideo-1.5` | 4632 | 2026-04-10 | No | NOASSERTION |
+| `ali-vilab/VACE` | 4091 | 2025-10-17 | No | Apache-2.0 |
+| `AiuniAI/Unique3D` | 3597 | 2025-07-17 | No | MIT |
+| `Tencent-Hunyuan/HunyuanImage-3.0` | 3318 | 2026-06-23 | No | NOASSERTION |
 | `stepfun-ai/Step-Video-T2V` | 3188 | 2025-03-17 | No | MIT |
-| `SkyworkAI/Matrix-Game` | 3020 | 2026-10-29 | No | MIT |
-| `Tencent-Hunyuan/HunyuanWorld-1.0` | 3005 | 2026-04-15 | No | NOASSERTION |
-| `PixArt-alpha/PixArt-sigma` | 1945 | 2024-10-31 | No | Apache-2.0 |
-| `Tencent-Hunyuan/HunyuanVideo-I2V` | 1858 | 2026-04-07 | No | NOASSERTION |
-| `Tencent-Hunyuan/HY-WorldPlay` | 1638 | 2026-11-25 | No | NOASSERTION |
-| `Tencent-Hunyuan/HunyuanWorld-Voyager` | 1614 | 2026-11-25 | No | NOASSERTION |
-| `lizhihao6/Sparc3D` | 1366 | 2025-06-16 | No | — |
-| `waymo-research/waymax` | 1121 | 2025-10-23 | No | NOASSERTION |
+| `SkyworkAI/Matrix-Game` | 3047 | 2026-10-29 | No | MIT |
+| `Tencent-Hunyuan/HunyuanWorld-1.0` | 3007 | 2026-04-15 | No | NOASSERTION |
+| `PixArt-alpha/PixArt-sigma` | 1944 | 2024-10-31 | No | Apache-2.0 |
+| `Tencent-Hunyuan/HunyuanVideo-I2V` | 1859 | 2026-04-07 | No | NOASSERTION |
+| `Tencent-Hunyuan/HY-WorldPlay` | 1645 | 2026-11-25 | No | NOASSERTION |
+| `Tencent-Hunyuan/HunyuanWorld-Voyager` | 1617 | 2026-11-25 | No | NOASSERTION |
+| `lizhihao6/Sparc3D` | 1367 | 2025-06-16 | No | — |
+| `waymo-research/waymax` | 1124 | 2025-10-23 | No | NOASSERTION |
 | `PKU-YuanGroup/ConsisID` | 866 | 2026-04-14 | No | Apache-2.0 |
 | `ali-vilab/UniAnimate-DiT` | 857 | 2025-04-27 | No | — |
 | `KovenYu/WonderWorld` | 747 | 2025-04-14 | No | — |
-| `flymin/MagicDrive-V2` | 728 | 2025-06-26 | No | AGPL-3.0 |
+| `flymin/MagicDrive-V2` | 726 | 2025-06-26 | No | AGPL-3.0 |
 | `pengHTYX/Era3D` | 650 | 2024-12-09 | No | AGPL-3.0 |
-| `Gsunshine/meanflow` | 629 | 2026-03-13 | No | MIT |
-| `Kevin-thu/Epona` | 398 | 2025-07-22 | No | MIT |
-| `Tencent-Hunyuan/FlashVDM` | 340 | 2026-03-13 | No | NOASSERTION |
-| `byliutao/1Prompt1Story` | 321 | 2025-10-20 | No | MIT |
+| `Gsunshine/meanflow` | 630 | 2026-03-13 | No | MIT |
+| `Kevin-thu/Epona` | 400 | 2025-07-22 | No | MIT |
+| `Tencent-Hunyuan/FlashVDM` | 341 | 2026-03-13 | No | NOASSERTION |
+| `byliutao/1Prompt1Story` | 322 | 2025-10-20 | No | MIT |
 | `bytedance/X-Dyna` | 268 | 2025-01-30 | No | Apache-2.0 |
 | `LMD0311/HERMES` | 265 | 2026-11-08 | No | Apache-2.0 |
 | `octree-nn/octfusion` | 236 | 2025-07-02 | No | — |
 | `Sage-PhysicalAI/Infinite-Mobility` | 196 | 2025-07-25 | No | BSD-3-Clause |
 | `showlab/D-AR` | 137 | 2026-01-29 | No | MIT |
 | `liulin815/DriveWorld-VLA` | 129 | 2026-07-08 | No | — |
-| `ucaszyp/World4Drive` | 115 | 2025-12-31 | No | Apache-2.0 |
-| `Tencent-Hunyuan/iFSQ` | 108 | 2026-01-27 | No | NOASSERTION |
+| `ucaszyp/World4Drive` | 116 | 2025-12-31 | No | Apache-2.0 |
+| `Tencent-Hunyuan/iFSQ` | 107 | 2026-01-27 | No | NOASSERTION |
 | `luping-liu/LongAlign` | 83 | 2025-04-23 | No | Apache-2.0 |
 | `nktoan/h-edit` | 80 | 2025-06-11 | No | Apache-2.0 |
 | `pittisl/PhyT2V` | 67 | 2025-07-31 | No | — |
 | `Bujiazi/ByTheWay` | 48 | 2025-10-10 | No | — |
 | `Advocate99/AssetFormer` | 40 | 2026-02-13 | No | — |
-| `jiangchaokang/VectorWorld` | 39 | 2026-06-23 | No | — |
+| `jiangchaokang/VectorWorld` | 40 | 2026-06-23 | No | — |
 | `xiaolul2/DynFlowDrive` | 26 | 2026-03-23 | No | — |
 | `Bomingmiao/NoiseDiffusion` | 15 | 2025-11-08 | No | MIT |
 | `Zechao-Guan/TopoDiT-3D` | 15 | 2025-05-13 | No | — |

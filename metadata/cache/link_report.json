@@ -229,7 +229,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-07-31T13:58:55Z",
       "reason": "",
-      "stars": 26093,
+      "stars": 26100,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -304,7 +304,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-06-23T13:12:44Z",
       "reason": "",
-      "stars": 3314,
+      "stars": 3318,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -343,7 +343,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-01-27T14:25:02Z",
       "reason": "",
-      "stars": 108,
+      "stars": 107,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -550,7 +550,7 @@
       "license": "MIT",
       "pushed_at": "2026-03-13T05:29:12Z",
       "reason": "",
-      "stars": 629,
+      "stars": 630,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -664,7 +664,7 @@
       "license": "MIT",
       "pushed_at": "2025-10-20T04:52:19Z",
       "reason": "",
-      "stars": 321,
+      "stars": 322,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -757,7 +757,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2024-10-31T01:20:19Z",
       "reason": "",
-      "stars": 1945,
+      "stars": 1944,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -883,7 +883,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-02-10T07:37:37Z",
       "reason": "",
-      "stars": 8513,
+      "stars": 8531,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -950,9 +950,9 @@
   "10-image-2d/sana (image_2d.jsonl:56)": {
     "homepage": {
       "content_type": "text/html; charset=utf-8",
-      "etag": "\"6b0e39b5-e5db\"",
+      "etag": "\"6b18fcfd-e5db\"",
       "final_url": "https://nvlabs.github.io/Sana/",
-      "last_modified": "Tue, 01 Dec 2026 03:06:29 GMT",
+      "last_modified": "Wed, 09 Dec 2026 07:02:21 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -1007,9 +1007,9 @@
       "homepage": "https://nvlabs.github.io/Sana/docs/",
       "last_modified": "",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-01T03:06:02Z",
+      "pushed_at": "2026-12-09T07:01:58Z",
       "reason": "",
-      "stars": 9954,
+      "stars": 10010,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1525,7 +1525,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-11-04T11:19:04Z",
       "reason": "",
-      "stars": 13246,
+      "stars": 13257,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1813,7 +1813,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-10-08T08:57:37Z",
       "reason": "",
-      "stars": 12867,
+      "stars": 12886,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1852,7 +1852,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-04-10T06:14:59Z",
       "reason": "",
-      "stars": 4628,
+      "stars": 4632,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1875,7 +1875,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-04-07T06:13:09Z",
       "reason": "",
-      "stars": 1858,
+      "stars": 1859,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2010,7 +2010,7 @@
       "license": "AGPL-3.0",
       "pushed_at": "2025-06-26T01:36:37Z",
       "reason": "",
-      "stars": 728,
+      "stars": 726,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2092,9 +2092,9 @@
   "20-video/omnihuman-1 (video.jsonl:48)": {
     "homepage": {
       "content_type": "text/html; charset=utf-8",
-      "etag": "\"68c28b44-2f46\"",
+      "etag": "\"68c28b43-2f46\"",
       "final_url": "https://omnihuman-lab.github.io/",
-      "last_modified": "Thu, 11 Sep 2025 08:41:40 GMT",
+      "last_modified": "Thu, 11 Sep 2025 08:41:39 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -2572,7 +2572,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-10-17T05:46:57Z",
       "reason": "",
-      "stars": 4084,
+      "stars": 4091,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2665,7 +2665,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-03-05T09:38:07Z",
       "reason": "",
-      "stars": 17551,
+      "stars": 17595,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2941,7 +2941,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-03-13T02:55:53Z",
       "reason": "",
-      "stars": 340,
+      "stars": 341,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3049,7 +3049,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2025-10-28T09:58:12Z",
       "reason": "",
-      "stars": 15647,
+      "stars": 15728,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3072,7 +3072,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2025-10-17T10:10:07Z",
       "reason": "",
-      "stars": 4616,
+      "stars": 4694,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3168,7 +3168,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-01-03T09:09:13Z",
       "reason": "",
-      "stars": 4635,
+      "stars": 4640,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3513,7 +3513,7 @@
       "license": "",
       "pushed_at": "2025-06-16T05:29:19Z",
       "reason": "",
-      "stars": 1366,
+      "stars": 1367,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3660,7 +3660,7 @@
       "license": "MIT",
       "pushed_at": "2026-10-27T05:03:08Z",
       "reason": "",
-      "stars": 14444,
+      "stars": 14521,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3699,7 +3699,7 @@
       "license": "MIT",
       "pushed_at": "2026-06-04T07:11:09Z",
       "reason": "",
-      "stars": 7553,
+      "stars": 7633,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3792,7 +3792,7 @@
       "license": "MIT",
       "pushed_at": "2025-07-17T21:29:05Z",
       "reason": "",
-      "stars": 3599,
+      "stars": 3597,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -4464,7 +4464,7 @@
   "40-3d-scene/wonderworld (scene_3d.jsonl:32)": {
     "homepage": {
       "content_type": "text/html; charset=UTF-8",
-      "etag": "\"67a67d131e7ada6bdba9d7efb5eccc4f-ssl\"",
+      "etag": "\"bd5d4af7ea2566ef915b4e41675f15d1-ssl\"",
       "final_url": "https://kovenyu.com/wonderworld/",
       "last_modified": "",
       "reason": "",
@@ -4793,7 +4793,7 @@
       "license": "MIT",
       "pushed_at": "2025-07-22T06:35:46Z",
       "reason": "",
-      "stars": 398,
+      "stars": 400,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -4943,7 +4943,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-04-15T17:27:25Z",
       "reason": "",
-      "stars": 3005,
+      "stars": 3007,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -4997,7 +4997,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-11-25T06:01:05Z",
       "reason": "",
-      "stars": 1614,
+      "stars": 1617,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5051,7 +5051,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-11-25T05:55:53Z",
       "reason": "",
-      "stars": 1638,
+      "stars": 1645,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5090,7 +5090,7 @@
       "license": "MIT",
       "pushed_at": "2026-10-29T02:26:29Z",
       "reason": "",
-      "stars": 3020,
+      "stars": 3047,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5103,9 +5103,9 @@
   "50-4d-dynamic-scene-world/nvidia-cosmos (world_4d.jsonl:20)": {
     "homepage": {
       "content_type": "text/html; charset=UTF-8",
-      "etag": "W/\"7aa52-6618773ad0a30\"",
+      "etag": "\"77a9c-662314d7c2b5e\"",
       "final_url": "https://www.nvidia.com/en-us/ai/cosmos/",
-      "last_modified": "Tue, 01 Dec 2026 00:17:29 GMT",
+      "last_modified": "Wed, 09 Dec 2026 10:55:53 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -5142,9 +5142,9 @@
       "homepage": "https://www.nvidia.com/en-us/ai/cosmos/",
       "last_modified": "",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-03T00:36:51Z",
+      "pushed_at": "2026-12-09T09:56:05Z",
       "reason": "",
-      "stars": 12526,
+      "stars": 12577,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5219,7 +5219,7 @@
       "license": "",
       "pushed_at": "2026-06-23T10:34:22Z",
       "reason": "",
-      "stars": 39,
+      "stars": 40,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5258,7 +5258,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2025-10-23T04:29:20Z",
       "reason": "",
-      "stars": 1121,
+      "stars": 1124,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5297,7 +5297,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-12-31T15:00:36Z",
       "reason": "",
-      "stars": 115,
+      "stars": 116,
       "state": "ok",
       "status": 200,
       "title": ""

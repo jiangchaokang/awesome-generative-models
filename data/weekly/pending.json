@@ -1,152 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T10:44:30Z",
+  "updated_at": "2026-12-14T16:35:47Z",
   "max_retry_weeks": 2,
   "entries": [
-    {
-      "arxiv_id": "2611.28732",
-      "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-      "published_date": "2026-11-25",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.30728",
-      "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
-      "published_date": "2026-11-23",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.32445",
-      "title": "A Mesh to Remember: Persistent Appearance for Interactive Video Worlds",
-      "published_date": "2026-11-24",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.32786",
-      "title": "Simulator-as-Proxy World Model for Robot Manipulation",
-      "published_date": "2026-11-24",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.33457",
-      "title": "Playfulness as Feedback for Agentic Game Development",
-      "published_date": "2026-11-24",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.34290",
-      "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-      "published_date": "2026-11-25",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.34693",
-      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-      "published_date": "2026-11-25",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.34813",
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "published_date": "2026-11-25",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.35375",
-      "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
-      "published_date": "2026-11-26",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.35700",
-      "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
-      "published_date": "2026-11-26",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.35735",
-      "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
-      "published_date": "2026-11-26",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.35782",
-      "title": "MaLiang: Painting Playable Game Worlds from Numbers",
-      "published_date": "2026-11-26",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.36565",
-      "title": "ReelCodeBench: Can Frontier LLMs Edit What They Rebuild?",
-      "published_date": "2026-11-26",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.37359",
-      "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
-      "published_date": "2026-11-27",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.37387",
-      "title": "TESLA: Native 4D Gaussian Splatting Generation with Temporally Structured Latents",
-      "published_date": "2026-11-27",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
-    {
-      "arxiv_id": "2611.37846",
-      "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
-      "published_date": "2026-11-27",
-      "first_seen_at": "2026-11-30T10:47:37Z",
-      "last_checked_at": "2026-11-30T10:47:37Z",
-      "retries": 0,
-      "reason_code": "H4_AFFILIATION_UNVERIFIED"
-    },
     {
       "arxiv_id": "2612.01730",
       "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
@@ -333,6 +189,177 @@
       "published_date": "2026-12-04",
       "first_seen_at": "2026-12-07T10:44:30Z",
       "last_checked_at": "2026-12-07T10:44:30Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.11580",
+      "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+      "published_date": "2026-12-09",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.12662",
+      "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+      "published_date": "2026-12-08",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.13611",
+      "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+      "published_date": "2026-12-08",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.14777",
+      "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+      "published_date": "2026-12-09",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.15199",
+      "title": "DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding",
+      "published_date": "2026-12-09",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.16349",
+      "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.16496",
+      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.16782",
+      "title": "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse Views",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17162",
+      "title": "DONK: Multiplayer World Models with Generative World State",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17246",
+      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17284",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17336",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.17667",
+      "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+      "published_date": "2026-12-10",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.18226",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "published_date": "2026-12-11",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.18922",
+      "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+      "published_date": "2026-12-11",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.18985",
+      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+      "published_date": "2026-12-11",
+      "first_seen_at": "2026-12-14T16:35:47Z",
+      "last_checked_at": "2026-12-14T16:35:47Z",
       "retries": 0,
       "reason_code": "H4_AFFILIATION_UNVERIFIED"
     }

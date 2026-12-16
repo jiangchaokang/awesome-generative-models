@@ -9,7 +9,7 @@
     "archived": false,
     "license": "MIT",
     "pushed_at": "2025-07-17T21:29:05Z",
-    "stars": 3597
+    "stars": 3599
   },
   "Bomingmiao/NoiseDiffusion": {
     "archived": false,
@@ -33,7 +33,7 @@
     "archived": false,
     "license": "MIT",
     "pushed_at": "2026-03-13T05:29:12Z",
-    "stars": 630
+    "stars": 633
   },
   "Kevin-thu/Epona": {
     "archived": false,
@@ -45,7 +45,7 @@
     "archived": false,
     "license": "",
     "pushed_at": "2025-04-14T04:52:47Z",
-    "stars": 747
+    "stars": 748
   },
   "LMD0311/HERMES": {
     "archived": false,
@@ -56,92 +56,92 @@
   "NVlabs/Sana": {
     "archived": false,
     "license": "Apache-2.0",
-    "pushed_at": "2026-12-09T07:01:58Z",
-    "stars": 10010
+    "pushed_at": "2026-12-11T03:05:46Z",
+    "stars": 10042
   },
   "PKU-YuanGroup/ConsisID": {
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2026-04-14T03:25:24Z",
-    "stars": 866
+    "stars": 867
   },
   "PixArt-alpha/PixArt-sigma": {
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2024-10-31T01:20:19Z",
-    "stars": 1944
+    "stars": 1943
   },
   "QwenLM/Qwen-Image": {
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2026-02-10T07:37:37Z",
-    "stars": 8531
+    "stars": 8540
   },
   "SkyworkAI/Matrix-Game": {
     "archived": false,
     "license": "MIT",
     "pushed_at": "2026-10-29T02:26:29Z",
-    "stars": 3047
+    "stars": 3060
   },
   "Tencent-Hunyuan/FlashVDM": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-03-13T02:55:53Z",
-    "stars": 341
+    "stars": 342
   },
   "Tencent-Hunyuan/HY-WorldPlay": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-11-25T05:55:53Z",
-    "stars": 1645
+    "stars": 1649
   },
   "Tencent-Hunyuan/Hunyuan3D-2": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2025-10-28T09:58:12Z",
-    "stars": 15728
+    "stars": 15886
   },
   "Tencent-Hunyuan/Hunyuan3D-2.1": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2025-10-17T10:10:07Z",
-    "stars": 4694
+    "stars": 4763
   },
   "Tencent-Hunyuan/HunyuanImage-3.0": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-06-23T13:12:44Z",
-    "stars": 3318
+    "stars": 3320
   },
   "Tencent-Hunyuan/HunyuanVideo": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-10-08T08:57:37Z",
-    "stars": 12886
+    "stars": 12911
   },
   "Tencent-Hunyuan/HunyuanVideo-1.5": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-04-10T06:14:59Z",
-    "stars": 4632
+    "stars": 4635
   },
   "Tencent-Hunyuan/HunyuanVideo-I2V": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-04-07T06:13:09Z",
-    "stars": 1859
+    "stars": 1860
   },
   "Tencent-Hunyuan/HunyuanWorld-1.0": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-04-15T17:27:25Z",
-    "stars": 3007
+    "stars": 3027
   },
   "Tencent-Hunyuan/HunyuanWorld-Voyager": {
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2026-11-25T06:01:05Z",
-    "stars": 1617
+    "stars": 1618
   },
   "Tencent-Hunyuan/iFSQ": {
     "archived": false,
@@ -153,19 +153,19 @@
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2025-01-03T09:09:13Z",
-    "stars": 4640
+    "stars": 4656
   },
   "VAST-AI-Research/TripoSR": {
     "archived": false,
     "license": "MIT",
     "pushed_at": "2026-06-04T07:11:09Z",
-    "stars": 7633
+    "stars": 7692
   },
   "Wan-Video/Wan2.1": {
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2026-03-05T09:38:07Z",
-    "stars": 17595
+    "stars": 17662
   },
   "Zechao-Guan/TopoDiT-3D": {
     "archived": false,
@@ -189,13 +189,13 @@
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2025-10-17T05:46:57Z",
-    "stars": 4091
+    "stars": 4101
   },
   "black-forest-labs/flux": {
     "archived": false,
     "license": "Apache-2.0",
     "pushed_at": "2025-07-31T13:58:55Z",
-    "stars": 26100
+    "stars": 26110
   },
   "byliutao/1Prompt1Story": {
     "archived": false,
@@ -213,7 +213,7 @@
     "archived": false,
     "license": "AGPL-3.0",
     "pushed_at": "2025-06-26T01:36:37Z",
-    "stars": 726
+    "stars": 724
   },
   "jiangchaokang/VectorWorld": {
     "archived": false,
@@ -231,7 +231,7 @@
     "archived": false,
     "license": "",
     "pushed_at": "2025-06-16T05:29:19Z",
-    "stars": 1367
+    "stars": 1366
   },
   "luping-liu/LongAlign": {
     "archived": false,
@@ -243,7 +243,7 @@
     "archived": false,
     "license": "MIT",
     "pushed_at": "2026-10-27T05:03:08Z",
-    "stars": 14521
+    "stars": 14580
   },
   "nktoan/h-edit": {
     "archived": false,
@@ -261,7 +261,7 @@
     "archived": false,
     "license": "AGPL-3.0",
     "pushed_at": "2024-12-09T05:41:15Z",
-    "stars": 650
+    "stars": 651
   },
   "pittisl/PhyT2V": {
     "archived": false,
@@ -291,7 +291,7 @@
     "archived": false,
     "license": "NOASSERTION",
     "pushed_at": "2025-10-23T04:29:20Z",
-    "stars": 1124
+    "stars": 1125
   },
   "xiaolul2/DynFlowDrive": {
     "archived": false,

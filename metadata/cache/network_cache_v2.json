@@ -2,617 +2,617 @@
   "entries": {
     "v2:arxiv-title:2310.08710": {
       "persist": true,
-      "timestamp": 1796838037.7443058,
+      "timestamp": 1797433649.2813704,
       "value": "Waymax: An Accelerated, Data-Driven Simulator for Large-Scale Autonomous Driving Research"
     },
     "v2:arxiv-title:2310.12945": {
       "persist": true,
-      "timestamp": 1796838037.7443595,
+      "timestamp": 1797433649.2814186,
       "value": "3D-GPT: Procedural 3D Modeling with Large Language Models"
     },
     "v2:arxiv-title:2403.02151": {
       "persist": true,
-      "timestamp": 1796838037.7444482,
+      "timestamp": 1797433649.281497,
       "value": "TripoSR: Fast 3D Object Reconstruction from a Single Image"
     },
     "v2:arxiv-title:2403.03206": {
       "persist": true,
-      "timestamp": 1796838037.7445915,
+      "timestamp": 1797433649.2816203,
       "value": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis"
     },
     "v2:arxiv-title:2403.04692": {
       "persist": true,
-      "timestamp": 1796838037.7444592,
+      "timestamp": 1797433649.2815092,
       "value": "PixArt-Σ: Weak-to-Strong Training of Diffusion Transformer for 4K Text-to-Image Generation"
     },
     "v2:arxiv-title:2403.06845": {
       "persist": true,
-      "timestamp": 1796838037.7442412,
+      "timestamp": 1797433649.2813108,
       "value": "DriveDreamer-2: LLM-Enhanced World Models for Diverse Driving Video Generation"
     },
     "v2:arxiv-title:2403.15698": {
       "persist": true,
-      "timestamp": 1796838037.7445338,
+      "timestamp": 1797433649.281572,
       "value": "SceneX: Procedural Controllable Large-scale Scene Generation"
     },
     "v2:arxiv-title:2404.07191": {
       "persist": true,
-      "timestamp": 1796838037.7442966,
+      "timestamp": 1797433649.2813606,
       "value": "InstantMesh: Efficient 3D Mesh Generation from a Single Image with Sparse-view Large Reconstruction Models"
     },
     "v2:arxiv-title:2405.11616": {
       "persist": true,
-      "timestamp": 1796838037.7445176,
+      "timestamp": 1797433649.281559,
       "value": "Era3D: High-Resolution Multiview Diffusion using Efficient Row-wise Attention"
     },
     "v2:arxiv-title:2405.20343": {
       "persist": true,
-      "timestamp": 1796838037.7443147,
+      "timestamp": 1797433649.2813785,
       "value": "Unique3D: High-Quality and Efficient 3D Mesh Generation from a Single Image"
     },
     "v2:arxiv-title:2405.20759": {
       "persist": true,
-      "timestamp": 1796838037.7445486,
+      "timestamp": 1797433649.281585,
       "value": "Information Theoretic Text-to-Image Alignment"
     },
     "v2:arxiv-title:2406.03293": {
       "persist": true,
-      "timestamp": 1796838037.7443988,
+      "timestamp": 1797433649.2814546,
       "value": "Text-to-Image Rectified Flow as Plug-and-Play Priors"
     },
     "v2:arxiv-title:2406.05641": {
       "persist": true,
-      "timestamp": 1796838037.744274,
+      "timestamp": 1797433649.2813404,
       "value": "PaRa: Personalizing Text-to-Image Diffusion via Parameter Rank Reduction"
     },
     "v2:arxiv-title:2406.05814": {
       "persist": true,
-      "timestamp": 1796838037.7443914,
+      "timestamp": 1797433649.2814481,
       "value": "TIGeR: Unifying Text-to-Image Generation and Retrieval with Large Multimodal Models"
     },
     "v2:arxiv-title:2406.10210": {
       "persist": true,
-      "timestamp": 1796838037.744542,
+      "timestamp": 1797433649.281579,
       "value": "Make It Count: Text-to-Image Generation with an Accurate Number of Objects"
     },
     "v2:arxiv-title:2407.14979": {
       "persist": true,
-      "timestamp": 1796838037.744497,
+      "timestamp": 1797433649.2815433,
       "value": "RGB2Point: 3D Point Cloud Generation from Single RGB Images"
     },
     "v2:arxiv-title:2408.06072": {
       "persist": true,
-      "timestamp": 1796838037.7444403,
+      "timestamp": 1797433649.2814898,
       "value": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer"
     },
     "v2:arxiv-title:2408.14732": {
       "persist": true,
-      "timestamp": 1796838037.7444232,
+      "timestamp": 1797433649.2814758,
       "value": "OctFusion: Octree-based Diffusion Models for 3D Shape Generation"
     },
     "v2:arxiv-title:2408.14837": {
       "persist": true,
-      "timestamp": 1796838037.744489,
+      "timestamp": 1797433649.2815363,
       "value": "Diffusion Models Are Real-Time Game Engines"
     },
     "v2:arxiv-title:2409.05463": {
       "persist": true,
-      "timestamp": 1796838037.7445261,
+      "timestamp": 1797433649.2815657,
       "value": "DriveScape: Towards High-Resolution Controllable Multi-View Driving Video Generation"
     },
     "v2:arxiv-title:2409.08215": {
       "persist": true,
-      "timestamp": 1796838037.744482,
+      "timestamp": 1797433649.2815297,
       "value": "LT3SD: Latent Trees for 3D Scene Diffusion"
     },
     "v2:arxiv-title:2410.01295": {
       "persist": true,
-      "timestamp": 1796838037.7443674,
+      "timestamp": 1797433649.2814264,
       "value": "LaGeM: A Large Geometry Model for 3D Representation Learning and Diffusion"
     },
     "v2:arxiv-title:2410.01699": {
       "persist": true,
-      "timestamp": 1796838037.7444067,
+      "timestamp": 1797433649.2814622,
       "value": "Accelerating Auto-regressive Text-to-Image Generation with Training-free Speculative Jacobi Decoding"
     },
     "v2:arxiv-title:2410.05954": {
       "persist": true,
-      "timestamp": 1796838037.7443428,
+      "timestamp": 1797433649.2814028,
       "value": "Pyramidal Flow Matching for Efficient Video Generative Modeling"
     },
     "v2:arxiv-title:2410.08261": {
       "persist": true,
-      "timestamp": 1796838037.7443516,
+      "timestamp": 1797433649.2814114,
       "value": "Meissonic: Revitalizing Masked Generative Transformers for Efficient High-Resolution Text-to-Image Synthesis"
     },
     "v2:arxiv-title:2410.10306": {
       "persist": true,
-      "timestamp": 1796838037.7443752,
+      "timestamp": 1797433649.2814336,
       "value": "Animate-X: Universal Character Image Animation with Enhanced Motion Representation"
     },
     "v2:arxiv-title:2410.10629": {
       "persist": true,
-      "timestamp": 1796838037.7443829,
+      "timestamp": 1797433649.281441,
       "value": "SANA: Efficient High-Resolution Image Synthesis with Linear Diffusion Transformers"
     },
     "v2:arxiv-title:2410.11817": {
       "persist": true,
-      "timestamp": 1796838037.7444153,
+      "timestamp": 1797433649.2814689,
       "value": "Improving Long-Text Alignment for Text-to-Image Diffusion Models"
     },
     "v2:arxiv-title:2410.13863": {
       "persist": true,
-      "timestamp": 1796838037.7445095,
+      "timestamp": 1797433649.2815518,
       "value": "Fluid: Scaling Autoregressive Text-to-image Generative Models with Continuous Tokens"
     },
     "v2:arxiv-title:2410.16719": {
       "persist": true,
-      "timestamp": 1796838037.7444746,
+      "timestamp": 1797433649.2815232,
       "value": "Progressive Compositionality in Text-to-Image Generative Models"
     },
     "v2:arxiv-title:2410.18084": {
       "persist": true,
-      "timestamp": 1796838037.7445564,
+      "timestamp": 1797433649.2815912,
       "value": "DynamicCity: Large-Scale 4D Occupancy Generation from Dynamic Scenes"
     },
     "v2:arxiv-title:2411.00769": {
       "persist": true,
-      "timestamp": 1796838037.7442627,
+      "timestamp": 1797433649.2813306,
       "value": "GameGen-X: Interactive Open-world Game Video Generation"
     },
     "v2:arxiv-title:2411.04989": {
       "persist": true,
-      "timestamp": 1796838037.744333,
+      "timestamp": 1797433649.2813957,
       "value": "SG-I2V: Self-Guided Trajectory Control in Image-to-Video Generation"
     },
     "v2:arxiv-title:2411.11252": {
       "persist": true,
-      "timestamp": 1796838037.7443244,
+      "timestamp": 1797433649.2813878,
       "value": "DrivingSphere: Building a High-fidelity 4D World for Closed-loop Simulation"
     },
     "v2:arxiv-title:2411.13807": {
       "persist": true,
-      "timestamp": 1796838037.7442856,
+      "timestamp": 1797433649.2813506,
       "value": "MagicDrive-V2: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control"
     },
     "v2:arxiv-title:2411.15236": {
       "persist": true,
-      "timestamp": 1796838037.7445838,
+      "timestamp": 1797433649.2816136,
       "value": "Text Embedding is Not All You Need: Attention Control for Text-to-Image Semantic Alignment with Text Self-Attention Maps"
     },
     "v2:arxiv-title:2411.16443": {
       "persist": true,
-      "timestamp": 1796838037.7445667,
+      "timestamp": 1797433649.2815986,
       "value": "SplatFlow: Multi-View Rectified Flow Model for 3D Gaussian Splatting Synthesis"
     },
     "v2:arxiv-title:2411.16503": {
       "persist": true,
-      "timestamp": 1796838037.744432,
+      "timestamp": 1797433649.2814827,
       "value": "Noise Diffusion for Enhancing Semantic Faithfulness in Text-to-Image Synthesis"
     },
     "v2:arxiv-title:2411.17440": {
       "persist": true,
-      "timestamp": 1796838037.7445748,
+      "timestamp": 1797433649.281605,
       "value": "Identity-Preserving Text-to-Video Generation by Frequency Decomposition"
     },
     "v2:arxiv-title:2411.17592": {
       "persist": true,
-      "timestamp": 1796838037.7444673,
+      "timestamp": 1797433649.2815163,
       "value": "VideoDirector: Precise Video Editing via Text-to-Video Models"
     },
     "v2:arxiv-title:2411.17697": {
       "persist": true,
-      "timestamp": 1796838040.6929162,
+      "timestamp": 1797433652.5440688,
       "value": "StableAnimator: High-Quality Identity-Preserving Human Image Animation"
     },
     "v2:arxiv-title:2411.18159": {
       "persist": true,
-      "timestamp": 1796838040.693145,
+      "timestamp": 1797433652.5442617,
       "value": "Type-R: Automatically Retouching Typos for Text-to-Image Generation"
     },
     "v2:arxiv-title:2412.00596": {
       "persist": true,
-      "timestamp": 1796838040.6929877,
+      "timestamp": 1797433652.5441277,
       "value": "PhyT2V: LLM-Guided Iterative Self-Refinement for Physics-Grounded Text-to-Video Generation"
     },
     "v2:arxiv-title:2412.01506": {
       "persist": true,
-      "timestamp": 1796838040.6928937,
+      "timestamp": 1797433652.54405,
       "value": "Structured 3D Latents for Scalable and Versatile 3D Generation"
     },
     "v2:arxiv-title:2412.02168": {
       "persist": true,
-      "timestamp": 1796838040.692932,
+      "timestamp": 1797433652.5440824,
       "value": "Generative Photography: Scene-Consistent Camera Control for Realistic Text-to-Image Synthesis"
     },
     "v2:arxiv-title:2412.02193": {
       "persist": true,
-      "timestamp": 1796838040.6931295,
+      "timestamp": 1797433652.5442486,
       "value": "LayoutVLM: Differentiable Optimization of 3D Layout via Vision-Language Models"
     },
     "v2:arxiv-title:2412.02912": {
       "persist": true,
-      "timestamp": 1796838040.693003,
+      "timestamp": 1797433652.5441403,
       "value": "ShapeWords: Guiding Text-to-Image Synthesis with 3D Shape-Aware Prompts"
     },
     "v2:arxiv-title:2412.03603": {
       "persist": true,
-      "timestamp": 1796838040.6931221,
+      "timestamp": 1797433652.5442424,
       "value": "HunyuanVideo: A Systematic Framework For Large Video Generative Models"
     },
     "v2:arxiv-title:2412.05435": {
       "persist": true,
-      "timestamp": 1796838040.6931517,
+      "timestamp": 1797433652.5442674,
       "value": "UniScene: Unified Occupancy-centric Driving Scene Generation"
     },
     "v2:arxiv-title:2412.05818": {
       "persist": true,
-      "timestamp": 1796838040.6930351,
+      "timestamp": 1797433652.5441675,
       "value": "SILMM: Self-Improving Large Multimodal Models for Compositional Text-to-Image Generation"
     },
     "v2:arxiv-title:2412.05848": {
       "persist": true,
-      "timestamp": 1796838040.6929576,
+      "timestamp": 1797433652.544103,
       "value": "MotionStone: Decoupled Motion Intensity Modulation with Diffusion Transformer for Image-to-Video Generation"
     },
     "v2:arxiv-title:2412.09283": {
       "persist": true,
-      "timestamp": 1796838040.692965,
+      "timestamp": 1797433652.5441089,
       "value": "InstanceCap: Improving Text-to-Video Generation via Instance-aware Structured Caption"
     },
     "v2:arxiv-title:2412.09619": {
       "persist": true,
-      "timestamp": 1796838040.693138,
+      "timestamp": 1797433652.5442557,
       "value": "SnapGen: Taming High-Resolution Text-to-Image Models for Mobile Devices with Efficient Architectures and Training"
     },
     "v2:arxiv-title:2412.09856": {
       "persist": true,
-      "timestamp": 1796838040.693084,
+      "timestamp": 1797433652.5442097,
       "value": "LinGen: Towards High-Resolution Minute-Length Text-to-Video Generation with Linear Computational Complexity"
     },
     "v2:arxiv-title:2412.11198": {
       "persist": true,
-      "timestamp": 1796838040.6930997,
+      "timestamp": 1797433652.544223,
       "value": "GEM: A Generalizable Ego-Vision Multimodal World Model for Fine-Grained Ego-Motion, Object Dynamics, and Scene Composition Control"
     },
     "v2:arxiv-title:2412.11596": {
       "persist": true,
-      "timestamp": 1796838040.6928773,
+      "timestamp": 1797433652.5440369,
       "value": "MeshArt: Generating Articulated Meshes with Structure-Guided Transformers"
     },
     "v2:arxiv-title:2412.13188": {
       "persist": true,
-      "timestamp": 1796838040.6928859,
+      "timestamp": 1797433652.5440435,
       "value": "StreetCrafter: Street View Synthesis with Controllable Video Diffusion Models"
     },
     "v2:arxiv-title:2412.21117": {
       "persist": true,
-      "timestamp": 1796838040.6929727,
+      "timestamp": 1797433652.5441153,
       "value": "Prometheus: 3D-Aware Latent Diffusion Models for Feed-Forward Text-to-3D Scene Generation"
     },
     "v2:arxiv-title:2501.03006": {
       "persist": true,
-      "timestamp": 1796838040.693091,
+      "timestamp": 1797433652.5442152,
       "value": "TransPixeler: Advancing Text-to-Video Generation with Transparency"
     },
     "v2:arxiv-title:2501.03059": {
       "persist": true,
-      "timestamp": 1796838040.6928694,
+      "timestamp": 1797433652.54403,
       "value": "Through-The-Mask: Mask-based Motion Trajectories for Image-to-Video Generation"
     },
     "v2:arxiv-title:2501.03575": {
       "persist": true,
-      "timestamp": 1796838040.693107,
+      "timestamp": 1797433652.544229,
       "value": "Cosmos World Foundation Model Platform for Physical AI"
     },
     "v2:arxiv-title:2501.06481": {
       "persist": true,
-      "timestamp": 1796838040.6930273,
+      "timestamp": 1797433652.5441608,
       "value": "Focus-N-Fix: Region-Aware Fine-Tuning for Text-to-Image Generation"
     },
     "v2:arxiv-title:2501.07647": {
       "persist": true,
-      "timestamp": 1796838040.692924,
+      "timestamp": 1797433652.5440755,
       "value": "BlobGEN-Vid: Compositional Text-to-Video Generation with Blob Video Representations"
     },
     "v2:arxiv-title:2501.08325": {
       "persist": true,
-      "timestamp": 1796838040.6929955,
+      "timestamp": 1797433652.5441337,
       "value": "GameFactory: Creating New Games with Generative Interactive Videos"
     },
     "v2:arxiv-title:2501.10021": {
       "persist": true,
-      "timestamp": 1796838040.6929088,
+      "timestamp": 1797433652.5440626,
       "value": "X-Dyna: Expressive Dynamic Human Image Animation"
     },
     "v2:arxiv-title:2501.12202": {
       "persist": true,
-      "timestamp": 1796838040.693051,
+      "timestamp": 1797433652.5441816,
       "value": "Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation"
     },
     "v2:arxiv-title:2501.12910": {
       "persist": true,
-      "timestamp": 1796838040.6929803,
+      "timestamp": 1797433652.5441215,
       "value": "PreciseCam: Precise Camera Control for Text-to-Image Generation"
     },
     "v2:arxiv-title:2501.13554": {
       "persist": true,
-      "timestamp": 1796838040.6930757,
+      "timestamp": 1797433652.544203,
       "value": "One-Prompt-One-Story: Free-Lunch Consistent Text-to-Image Generation Using a Single Prompt"
     },
     "v2:arxiv-title:2501.14729": {
       "persist": true,
-      "timestamp": 1796838040.6930199,
+      "timestamp": 1797433652.5441544,
       "value": "HERMES: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation"
     },
     "v2:arxiv-title:2501.18427": {
       "persist": true,
-      "timestamp": 1796838040.6930676,
+      "timestamp": 1797433652.5441952,
       "value": "SANA 1.5: Efficient Scaling of Training-Time and Inference-Time Compute in Linear Diffusion Transformer"
     },
     "v2:arxiv-title:2502.01061": {
       "persist": true,
-      "timestamp": 1796838040.6929018,
+      "timestamp": 1797433652.5440567,
       "value": "OmniHuman-1: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models"
     },
     "v2:arxiv-title:2502.02590": {
       "persist": true,
-      "timestamp": 1796838040.6930113,
+      "timestamp": 1797433652.5441473,
       "value": "Articulate AnyMesh: Open-Vocabulary 3D Articulated Objects Modeling"
     },
     "v2:arxiv-title:2502.06145": {
       "persist": true,
-      "timestamp": 1796838040.6929488,
+      "timestamp": 1797433652.544096,
       "value": "Animate Anyone 2: High-Fidelity Character Image Animation with Environment Affordance"
     },
     "v2:arxiv-title:2502.10248": {
       "persist": true,
-      "timestamp": 1796838040.6930594,
+      "timestamp": 1797433652.5441883,
       "value": "Step-Video-T2V Technical Report: The Practice, Challenges, and Future of Video Foundation Model"
     },
     "v2:arxiv-title:2502.10675": {
       "persist": true,
-      "timestamp": 1796838040.6929402,
+      "timestamp": 1797433652.5440888,
       "value": "Hierarchically-Structured Open-Vocabulary Indoor Scene Synthesis with Pre-trained Large Language Model"
     },
     "v2:arxiv-title:2502.12456": {
       "persist": true,
-      "timestamp": 1796838040.692859,
+      "timestamp": 1797433652.5440233,
       "value": "Not-So-Optimal Transport Flows for 3D Point Cloud Generation"
     },
     "v2:arxiv-title:2503.02187": {
       "persist": true,
-      "timestamp": 1796838040.693043,
+      "timestamp": 1797433652.5441742,
       "value": "h-Edit: Effective and Flexible Diffusion-Based Editing via Doob's h-Transform"
     },
     "v2:arxiv-title:2503.07598": {
       "persist": true,
-      "timestamp": 1796838040.692834,
+      "timestamp": 1797433652.5440042,
       "value": "VACE: All-in-One Video Creation and Editing"
     },
     "v2:arxiv-title:2503.08594": {
       "persist": true,
-      "timestamp": 1796838040.692848,
+      "timestamp": 1797433652.5440154,
       "value": "PointNSP: Autoregressive 3D Point Cloud Generation with Next-Scale Level-of-Detail Prediction"
     },
     "v2:arxiv-title:2503.13424": {
       "persist": true,
-      "timestamp": 1796838040.6931145,
+      "timestamp": 1797433652.5442362,
       "value": "Infinite Mobility: Scalable High-Fidelity Synthesis of Articulated Objects via Procedural Generation"
     },
     "v2:arxiv-title:2503.13479": {
       "persist": true,
-      "timestamp": 1796838043.788759,
+      "timestamp": 1797433656.0991597,
       "value": "EAGLE: Contextual Point Cloud Generation via Adaptive Continuous Normalizing Flow with Self-Attention"
     },
     "v2:arxiv-title:2503.14445": {
       "persist": true,
-      "timestamp": 1796838043.7888126,
+      "timestamp": 1797433656.099207,
       "value": "Bolt3D: Generating 3D Scenes in Seconds"
     },
     "v2:arxiv-title:2503.15855": {
       "persist": true,
-      "timestamp": 1796838043.7888293,
+      "timestamp": 1797433656.099222,
       "value": "VideoRFSplat: Direct Scene-Level Text-to-3D Gaussian Splatting Generation with Flexible Pose and Multi-View Joint Modeling"
     },
     "v2:arxiv-title:2503.16302": {
       "persist": true,
-      "timestamp": 1796838043.7886717,
+      "timestamp": 1797433656.0990982,
       "value": "Unleashing Vecset Diffusion Model for Fast Shape Generation"
     },
     "v2:arxiv-title:2503.16375": {
       "persist": true,
-      "timestamp": 1796838043.7888205,
+      "timestamp": 1797433656.0992136,
       "value": "NuiScene: Exploring Efficient Generation of Unbounded Outdoor Scenes"
     },
     "v2:arxiv-title:2503.16420": {
       "persist": true,
-      "timestamp": 1796838043.7887104,
+      "timestamp": 1797433656.0991313,
       "value": "SynCity: Training-Free Generation of 3D Worlds"
     },
     "v2:arxiv-title:2503.18324": {
       "persist": true,
-      "timestamp": 1796838043.788853,
+      "timestamp": 1797433656.0992432,
       "value": "Plug-and-Play Interpretable Responsible Text-to-Image Generation via Dual-Space Multi-facet Concept Control"
     },
     "v2:arxiv-title:2503.18476": {
       "persist": true,
-      "timestamp": 1796838043.7886024,
+      "timestamp": 1797433656.0990381,
       "value": "Global-Local Tree Search in VLMs for 3D Indoor Scene Generation"
     },
     "v2:arxiv-title:2503.18938": {
       "persist": true,
-      "timestamp": 1796838043.7887175,
+      "timestamp": 1797433656.099138,
       "value": "AdaWorld: Learning Adaptable World Models with Latent Actions"
     },
     "v2:arxiv-title:2503.19897": {
       "persist": true,
-      "timestamp": 1796838043.7885268,
+      "timestamp": 1797433656.0989678,
       "value": "Scaling Down Text Encoders of Text-to-Image Diffusion Models"
     },
     "v2:arxiv-title:2503.20314": {
       "persist": true,
-      "timestamp": 1796838043.78886,
+      "timestamp": 1797433656.0992498,
       "value": "Wan: Open and Advanced Large-Scale Video Generative Models"
     },
     "v2:arxiv-title:2503.21732": {
       "persist": true,
-      "timestamp": 1796838043.7885504,
+      "timestamp": 1797433656.0989907,
       "value": "SparseFlex: High-Resolution and Arbitrary-Topology 3D Shape Modeling"
     },
     "v2:arxiv-title:2503.21781": {
       "persist": true,
-      "timestamp": 1796838043.7885408,
+      "timestamp": 1797433656.0989828,
       "value": "VideoMage: Multi-Subject and Motion Customization of Text-to-Video Diffusion Models"
     },
     "v2:arxiv-title:2503.22231": {
       "persist": true,
-      "timestamp": 1796838043.7887907,
+      "timestamp": 1797433656.0991876,
       "value": "CoGen: 3D Consistent Video Generation via Adaptive Conditioning for Autonomous Driving"
     },
     "v2:arxiv-title:2503.23284": {
       "persist": true,
-      "timestamp": 1796838043.788798,
+      "timestamp": 1797433656.0991938,
       "value": "SketchVideo: Sketch-based Video Generation and Editing"
     },
     "v2:arxiv-title:2504.01724": {
       "persist": true,
-      "timestamp": 1796838043.7887409,
+      "timestamp": 1797433656.0991452,
       "value": "DreamActor-M1: Holistic, Expressive and Robust Human Image Animation with Hybrid Guidance"
     },
     "v2:arxiv-title:2504.06752": {
       "persist": true,
-      "timestamp": 1796838043.78861,
+      "timestamp": 1797433656.099045,
       "value": "Compass Control: Multi Object Orientation Control for Text-to-Image Generation"
     },
     "v2:arxiv-title:2504.06861": {
       "persist": true,
-      "timestamp": 1796838043.7885602,
+      "timestamp": 1797433656.0989993,
       "value": "EIDT-V: Exploiting Intersections in Diffusion Trajectories for Model-Agnostic, Zero-Shot, Training-Free Text-to-Video Generation"
     },
     "v2:arxiv-title:2504.08685": {
       "persist": true,
-      "timestamp": 1796838043.788648,
+      "timestamp": 1797433656.0990782,
       "value": "Seaweed-7B: Cost-Effective Training of Video Generation Foundation Model"
     },
     "v2:arxiv-title:2504.09975": {
       "persist": true,
-      "timestamp": 1796838043.7885685,
+      "timestamp": 1797433656.0990067,
       "value": "OctGPT: Octree-based Multiscale Autoregressive Models for 3D Shape Generation"
     },
     "v2:arxiv-title:2504.11289": {
       "persist": true,
-      "timestamp": 1796838043.788664,
+      "timestamp": 1797433656.0990918,
       "value": "UniAnimate-DiT: Human Image Animation with Large-Scale Video Diffusion Transformer"
     },
     "v2:arxiv-title:2504.11346": {
       "persist": true,
-      "timestamp": 1796838043.7886167,
+      "timestamp": 1797433656.099051,
       "value": "Seedream 3.0 Technical Report"
     },
     "v2:arxiv-title:2504.11739": {
       "persist": true,
-      "timestamp": 1796838043.7885876,
+      "timestamp": 1797433656.0990255,
       "value": "The Devil is in the Prompts: Retrieval-Augmented Prompt Optimization for Text-to-Video Generation"
     },
     "v2:arxiv-title:2504.12369": {
       "persist": true,
-      "timestamp": 1796838043.7886956,
+      "timestamp": 1797433656.099118,
       "value": "WorldMem: Long-term Consistent World Simulation with Memory"
     },
     "v2:arxiv-title:2505.02648": {
       "persist": true,
-      "timestamp": 1796838043.7887747,
+      "timestamp": 1797433656.0991735,
       "value": "MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation"
     },
     "v2:arxiv-title:2505.02836": {
       "persist": true,
-      "timestamp": 1796838043.7887828,
+      "timestamp": 1797433656.0991805,
       "value": "Scenethesis: A Language and Vision Agentic Framework for 3D Scene Generation"
     },
     "v2:arxiv-title:2505.04622": {
       "persist": true,
-      "timestamp": 1796838043.7887504,
+      "timestamp": 1797433656.0991526,
       "value": "PrimitiveAnything: Human-Crafted 3D Primitive Assembly Generation with Auto-Regressive Transformer"
     },
     "v2:arxiv-title:2505.09140": {
       "persist": true,
-      "timestamp": 1796838043.7885787,
+      "timestamp": 1797433656.0990171,
       "value": "TopoDiT-3D: Topology-Aware Diffusion Transformer with Bottleneck Structure for 3D Point Cloud Generation"
     },
     "v2:arxiv-title:2505.13447": {
       "persist": true,
-      "timestamp": 1796838043.7886791,
+      "timestamp": 1797433656.0991042,
       "value": "Mean Flows for One-step Generative Modeling"
     },
     "v2:arxiv-title:2505.14521": {
       "persist": true,
-      "timestamp": 1796838043.788806,
+      "timestamp": 1797433656.0992007,
       "value": "Sparc3D: Sparse Representation and Construction for High-Resolution 3D Shapes Modeling"
     },
     "v2:arxiv-title:2505.20287": {
       "persist": true,
-      "timestamp": 1796838043.7886329,
+      "timestamp": 1797433656.099065,
       "value": "MotionPro: A Precise Motion Controller for Image-to-Video Generation"
     },
     "v2:arxiv-title:2505.21070": {
       "persist": true,
-      "timestamp": 1796838043.78864,
+      "timestamp": 1797433656.099071,
       "value": "Minute-Long Videos with Dual Parallelisms"
     },
     "v2:arxiv-title:2505.21960": {
       "persist": true,
-      "timestamp": 1796838043.7886252,
+      "timestamp": 1797433656.0990584,
       "value": "One-Way Ticket:Time-Independent Unified Encoder for Distilling Text-to-Image Diffusion Models"
     },
     "v2:arxiv-title:2505.23660": {
       "persist": true,
-      "timestamp": 1796838043.7885947,
+      "timestamp": 1797433656.0990314,
       "value": "D-AR: Diffusion via Autoregressive Models"
     },
     "v2:arxiv-title:2505.24877": {
       "persist": true,
-      "timestamp": 1796838043.7888372,
+      "timestamp": 1797433656.0992289,
       "value": "AdaHuman: Animatable Detailed 3D Human Generation with Compositional Multiview Diffusion"
     },
     "v2:arxiv-title:2506.02459": {
       "persist": true,
-      "timestamp": 1796838043.7887666,
+      "timestamp": 1797433656.0991664,
       "value": "ReSpace: Text-Driven Autoregressive 3D Indoor Scene Synthesis and Editing"
     },
     "v2:arxiv-title:2506.04225": {
       "persist": true,
-      "timestamp": 1796838043.788845,
+      "timestamp": 1797433656.099236,
       "value": "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation"
     },
     "v2:arxiv-title:2506.05341": {
       "persist": true,
-      "timestamp": 1796838043.7886882,
+      "timestamp": 1797433656.0991118,
       "value": "Direct Numerical Layout Generation for 3D Indoor Scene Synthesis via Spatial Reasoning"
     },
     "v2:arxiv-title:2506.05573": {
       "persist": true,
-      "timestamp": 1796838043.7887032,
+      "timestamp": 1797433656.099125,
       "value": "PartCrafter: Structured 3D Mesh Generation via Compositional Latent Diffusion Transformers"
     },
     "v2:arxiv-title:2506.07932": {
       "persist": true,
-      "timestamp": 1796838043.7886562,
+      "timestamp": 1797433656.0990846,
       "value": "Squeeze3D: Extreme Neural Compression with Latent Space Bridging"
     },
     "v2:arxiv-title:2506.09113": {
       "persist": true,
-      "timestamp": 1796838046.8779538,
+      "timestamp": 1797433658.5788581,
       "value": "Seedance 1.0: Exploring the Boundaries of Video Generation Models"
     },
     "v2:arxiv-title:2506.16504": {
       "persist": true,
-      "timestamp": 1796838046.877876,
+      "timestamp": 1797433658.5787888,
       "value": "Hunyuan3D 2.5: Towards High-Fidelity 3D Assets Generation with Ultimate Details"
     },
     "v2:arxiv-title:2506.17074": {
       "persist": true,
-      "timestamp": 1796838046.8780582,
+      "timestamp": 1797433658.5789664,
       "value": "Assembler: Scalable 3D Part Assembly via Anchor Point Diffusion"
     },
     "v2:arxiv-title:2506.18538": {
@@ -622,392 +622,392 @@
     },
     "v2:arxiv-title:2506.18701": {
       "persist": true,
-      "timestamp": 1796838046.8778148,
+      "timestamp": 1797433658.5787306,
       "value": "Matrix-Game: Interactive World Foundation Model"
     },
     "v2:arxiv-title:2506.20590": {
       "persist": true,
-      "timestamp": 1796838046.8779984,
+      "timestamp": 1797433658.578899,
       "value": "WonderFree: Enhancing Novel View Quality and Cross-View Consistency for 3D Scene Exploration"
     },
     "v2:arxiv-title:2506.22291": {
       "persist": true,
-      "timestamp": 1796838046.8779905,
+      "timestamp": 1797433658.5788913,
       "value": "RoomCraft: Controllable and Complete 3D Indoor Scene Generation"
     },
     "v2:arxiv-title:2506.24113": {
       "persist": true,
-      "timestamp": 1796838046.8778374,
+      "timestamp": 1797433658.5787506,
       "value": "Epona: Autoregressive Diffusion World Model for Autonomous Driving"
     },
     "v2:arxiv-title:2507.00603": {
       "persist": true,
-      "timestamp": 1796838046.8780508,
+      "timestamp": 1797433658.5789473,
       "value": "World4Drive: End-to-End Autonomous Driving via Intention-aware Physical Latent World Model"
     },
     "v2:arxiv-title:2507.02857": {
       "persist": true,
-      "timestamp": 1796838046.8780434,
+      "timestamp": 1797433658.5789404,
       "value": "AnyI2V: Animating Any Conditional Image with Motion Control"
     },
     "v2:arxiv-title:2507.06165": {
       "persist": true,
-      "timestamp": 1796838046.8780136,
+      "timestamp": 1797433658.5789132,
       "value": "OmniPart: Part-Aware 3D Generation with Semantic Decoupling and Structural Cohesion"
     },
     "v2:arxiv-title:2507.08772": {
       "persist": true,
-      "timestamp": 1796838046.8778846,
+      "timestamp": 1797433658.5787957,
       "value": "From One to More: Contextual Part Latents for 3D Generation"
     },
     "v2:arxiv-title:2507.17745": {
       "persist": true,
-      "timestamp": 1796838046.8778298,
+      "timestamp": 1797433658.5787435,
       "value": "Ultra3D: Efficient and High-Fidelity 3D Generation with Part Attention"
     },
     "v2:arxiv-title:2507.19058": {
       "persist": true,
-      "timestamp": 1796838046.8780062,
+      "timestamp": 1797433658.5789065,
       "value": "ScenePainter: Semantically Consistent Perpetual 3D Scene Generation with Concept Relation Alignment"
     },
     "v2:arxiv-title:2507.21809": {
       "persist": true,
-      "timestamp": 1796838046.878022,
+      "timestamp": 1797433658.5789208,
       "value": "HunyuanWorld 1.0: Generating Immersive, Explorable, and Interactive 3D Worlds from Words or Pixels"
     },
     "v2:arxiv-title:2508.02324": {
       "persist": true,
-      "timestamp": 1796838046.877822,
+      "timestamp": 1797433658.5787363,
       "value": "Qwen-Image Technical Report"
     },
     "v2:arxiv-title:2508.11952": {
       "persist": true,
-      "timestamp": 1796838046.877868,
+      "timestamp": 1797433658.5787814,
       "value": "UniUGG: Unified 3D Understanding and Generation via Geometric-Semantic Encoding"
     },
     "v2:arxiv-title:2508.15169": {
       "persist": true,
-      "timestamp": 1796838046.877908,
+      "timestamp": 1797433658.5788167,
       "value": "MeSS: City Mesh-Guided Outdoor Scene Generation with Cross-View Consistent Diffusion"
     },
     "v2:arxiv-title:2508.17832": {
       "persist": true,
-      "timestamp": 1796838046.8779612,
+      "timestamp": 1797433658.578865,
       "value": "HLG: Comprehensive 3D Room Construction via Hierarchical Layout Generation"
     },
     "v2:arxiv-title:2509.05263": {
       "persist": true,
-      "timestamp": 1796838046.8778462,
+      "timestamp": 1797433658.5787601,
       "value": "LatticeWorld: A Multimodal Large Language Model-Empowered Framework for Interactive Complex World Generation"
     },
     "v2:arxiv-title:2509.14981": {
       "persist": true,
-      "timestamp": 1796838046.8779836,
+      "timestamp": 1797433658.5788846,
       "value": "SPATIALGEN: Layout-guided 3D Indoor Scene Generation"
     },
     "v2:arxiv-title:2509.15249": {
       "persist": true,
-      "timestamp": 1796838046.8778534,
+      "timestamp": 1797433658.5787673,
       "value": "Causal Reasoning Elicits Controllable 3D Scene Generation"
     },
     "v2:arxiv-title:2509.20414": {
       "persist": true,
-      "timestamp": 1796838046.8777843,
+      "timestamp": 1797433658.5787039,
       "value": "SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent"
     },
     "v2:arxiv-title:2509.22281": {
       "persist": true,
-      "timestamp": 1796838046.8780293,
+      "timestamp": 1797433658.5789278,
       "value": "MesaTask: Towards Task-Driven Tabletop Scene Generation via 3D Spatial Reasoning"
     },
     "v2:arxiv-title:2509.23951": {
       "persist": true,
-      "timestamp": 1796838046.87793,
+      "timestamp": 1797433658.5788364,
       "value": "HunyuanImage 3.0 Technical Report"
     },
     "v2:arxiv-title:2509.25079": {
       "persist": true,
-      "timestamp": 1796838046.8779004,
+      "timestamp": 1797433658.5788095,
       "value": "UniLat3D: Geometry-Appearance Unified Latents for Single-Stage 3D Generation"
     },
     "v2:arxiv-title:2510.02178": {
       "persist": true,
-      "timestamp": 1796838046.8779461,
+      "timestamp": 1797433658.5788517,
       "value": "DisCo-Layout: Disentangling and Coordinating Semantic and Physical Refinement in a Multi-Agent Framework for 3D Indoor Layout Synthesis"
     },
     "v2:arxiv-title:2510.13678": {
       "persist": true,
-      "timestamp": 1796838046.8777966,
+      "timestamp": 1797433658.5787146,
       "value": "FlashWorld: High-quality 3D Scene Generation within Seconds"
     },
     "v2:arxiv-title:2510.14977": {
       "persist": true,
-      "timestamp": 1796838046.8778923,
+      "timestamp": 1797433658.578803,
       "value": "Terra: Explorable Native 3D World Model with Point Latents"
     },
     "v2:arxiv-title:2510.23880": {
       "persist": true,
-      "timestamp": 1796838046.8780715,
+      "timestamp": 1797433658.5789807,
       "value": "TRELLISWorld: Training-Free World Generation from Object Generators"
     },
     "v2:arxiv-title:2510.26140": {
       "persist": true,
-      "timestamp": 1796838046.878036,
+      "timestamp": 1797433658.578934,
       "value": "FullPart: Generating each 3D Part at Full Resolution"
     },
     "v2:arxiv-title:2511.18173": {
       "persist": true,
-      "timestamp": 1796838046.8779767,
+      "timestamp": 1797433658.5788786,
       "value": "EgoControl: Controllable Egocentric Video Generation via 3D Full-Body Poses"
     },
     "v2:arxiv-title:2511.18870": {
       "persist": true,
-      "timestamp": 1796838046.8778603,
+      "timestamp": 1797433658.5787735,
       "value": "HunyuanVideo 1.5 Technical Report"
     },
     "v2:arxiv-title:2511.22456": {
       "persist": true,
-      "timestamp": 1796838046.8779368,
+      "timestamp": 1797433658.5788429,
       "value": "ITS3D: Inference-Time Scaling for Text-Guided 3D Diffusion Models"
     },
     "v2:arxiv-title:2512.02012": {
       "persist": true,
-      "timestamp": 1796838046.8779159,
+      "timestamp": 1797433658.5788243,
       "value": "Improved Mean Flows: On the Challenges of Fastforward Generative Models"
     },
     "v2:arxiv-title:2512.03052": {
       "persist": true,
-      "timestamp": 1796838046.8779235,
+      "timestamp": 1797433658.5788305,
       "value": "LATTICE: Democratize High-Fidelity 3D Generation at Scale"
     },
     "v2:arxiv-title:2512.09164": {
       "persist": true,
-      "timestamp": 1796838046.8780646,
+      "timestamp": 1797433658.5789742,
       "value": "WonderZoom: Multi-Scale 3D World Generation"
     },
     "v2:arxiv-title:2512.14614": {
       "persist": true,
-      "timestamp": 1796838046.877807,
+      "timestamp": 1797433658.578723,
       "value": "WorldPlay: Towards Long-Term Geometric Consistency for Real-Time Interactive World Modeling"
     },
     "v2:arxiv-title:2512.21185": {
       "persist": true,
-      "timestamp": 1796838046.8780866,
+      "timestamp": 1797433658.5789943,
       "value": "UltraShape 1.0: High-Fidelity 3D Shape Generation via Scalable Geometric Refinement"
     },
     "v2:arxiv-title:2601.17124": {
       "persist": true,
-      "timestamp": 1796838046.878079,
+      "timestamp": 1797433658.5789876,
       "value": "iFSQ: Improving FSQ for Image Generation with 1 Line of Code"
     },
     "v2:arxiv-title:2601.19785": {
       "persist": true,
-      "timestamp": 1796838046.8779693,
+      "timestamp": 1797433658.578872,
       "value": "GeoDiff3D: Self-Supervised 3D Scene Generation with Geometry-Constrained 2D Diffusion Guidance"
     },
     "v2:arxiv-title:2602.01536": {
       "persist": true,
-      "timestamp": 1796838049.932045,
+      "timestamp": 1797433661.881035,
       "value": "UniDWM: Towards a Unified Driving World Model via Multifaceted Representation Learning"
     },
     "v2:arxiv-title:2602.04770": {
       "persist": true,
-      "timestamp": 1796838049.932205,
+      "timestamp": 1797433661.8811762,
       "value": "Generative Modeling via Drifting"
     },
     "v2:arxiv-title:2602.06521": {
       "persist": true,
-      "timestamp": 1796838049.9321237,
+      "timestamp": 1797433661.8811085,
       "value": "DriveWorld-VLA: Unified Latent-Space World Modeling with Vision-Language-Action for Autonomous Driving"
     },
     "v2:arxiv-title:2602.12100": {
       "persist": true,
-      "timestamp": 1796838049.9319391,
+      "timestamp": 1797433661.8809216,
       "value": "AssetFormer: Modular 3D Assets Generation with Autoregressive Transformer"
     },
     "v2:arxiv-title:2602.17040": {
       "persist": true,
-      "timestamp": 1796838049.9320993,
+      "timestamp": 1797433661.8810852,
       "value": "Fuse3D: Generating 3D Assets Controlled by Multi-Image Fusion"
     },
     "v2:arxiv-title:2602.24096": {
       "persist": true,
-      "timestamp": 1796838049.9320767,
+      "timestamp": 1797433661.8810642,
       "value": "DiffusionHarmonizer: Bridging Neural Reconstruction and Photorealistic Simulation with Online Diffusion Enhancer"
     },
     "v2:arxiv-title:2603.14062": {
       "persist": true,
-      "timestamp": 1796838049.9320369,
+      "timestamp": 1797433661.8810265,
       "value": "TMPDiff: Temporal Mixed-Precision for Diffusion Models"
     },
     "v2:arxiv-title:2603.14936": {
       "persist": true,
-      "timestamp": 1796838049.9318645,
+      "timestamp": 1797433661.880867,
       "value": "Bridging the Intention-Expression Gap: Aligning Multi-Dimensional Preferences via Hierarchical Relevance Feedback in Text-to-Image Diffusion"
     },
     "v2:arxiv-title:2603.15279": {
       "persist": true,
-      "timestamp": 1796838049.9320607,
+      "timestamp": 1797433661.8810496,
       "value": "Faster Inference of Flow-Based Generative Models via Improved Data-Noise Coupling"
     },
     "v2:arxiv-title:2603.15478": {
       "persist": true,
-      "timestamp": 1796838049.93203,
+      "timestamp": 1797433661.88102,
       "value": "ViFeEdit: A Video-Free Tuner of Your Video Diffusion Transformer"
     },
     "v2:arxiv-title:2603.16099": {
       "persist": true,
-      "timestamp": 1796838049.9320219,
+      "timestamp": 1797433661.881013,
       "value": "OneWorld: Taming Scene Generation with 3D Unified Representation Autoencoder"
     },
     "v2:arxiv-title:2603.16711": {
       "persist": true,
-      "timestamp": 1796838049.9321473,
+      "timestamp": 1797433661.8811297,
       "value": "Search2Motion: Training-Free Object-Level Motion Control via Attention-Consensus Search"
     },
     "v2:arxiv-title:2603.17652": {
       "persist": true,
-      "timestamp": 1796838049.9321396,
+      "timestamp": 1797433661.8811226,
       "value": "VectorWorld: Efficient Streaming World Model via Diffusion Flow on Vector Graphs"
     },
     "v2:arxiv-title:2603.17965": {
       "persist": true,
-      "timestamp": 1796838049.9321544,
+      "timestamp": 1797433661.8811371,
       "value": "LaDe: Unified Multi-Layered Graphic Media Generation and Decomposition"
     },
     "v2:arxiv-title:2603.18627": {
       "persist": true,
-      "timestamp": 1796838049.9319987,
+      "timestamp": 1797433661.880992,
       "value": "Agentic Flow Steering and Parallel Rollout Search for Spatially Grounded Text-to-Image Generation"
     },
     "v2:arxiv-title:2603.19206": {
       "persist": true,
-      "timestamp": 1796838049.9320686,
+      "timestamp": 1797433661.8810568,
       "value": "RPiAE: A Representation-Pivoted Autoencoder Enhancing Both Image Generation and Editing"
     },
     "v2:arxiv-title:2603.19216": {
       "persist": true,
-      "timestamp": 1796838049.9321074,
+      "timestamp": 1797433661.881092,
       "value": "DreamPartGen: Semantically Grounded Part-Level 3D Generation via Collaborative Latent Denoising"
     },
     "v2:arxiv-title:2603.19222": {
       "persist": true,
-      "timestamp": 1796838049.9320054,
+      "timestamp": 1797433661.8809981,
       "value": "Spectrally-Guided Diffusion Noise Schedules"
     },
     "v2:arxiv-title:2603.19360": {
       "persist": true,
-      "timestamp": 1796838049.9319212,
+      "timestamp": 1797433661.8809052,
       "value": "Warm-Start Flow Matching for Guaranteed Fast Text/Image Generation"
     },
     "v2:arxiv-title:2603.19598": {
       "persist": true,
-      "timestamp": 1796838049.931964,
+      "timestamp": 1797433661.880943,
       "value": "FlowScene: Style-Consistent Indoor Scene Generation with Multimodal Graph Rectified Flow"
     },
     "v2:arxiv-title:2603.19675": {
       "persist": true,
-      "timestamp": 1796838049.9321828,
+      "timestamp": 1797433661.8811636,
       "value": "DynFlowDrive: Flow-Based Dynamic World Modeling for Autonomous Driving"
     },
     "v2:arxiv-title:2603.20192": {
       "persist": true,
-      "timestamp": 1796838049.9319305,
+      "timestamp": 1797433661.8809142,
       "value": "LumosX: Relate Any Identities with Their Attributes for Personalized Video Generation"
     },
     "v2:arxiv-title:2603.20470": {
       "persist": true,
-      "timestamp": 1796838049.9321318,
+      "timestamp": 1797433661.881116,
       "value": "DiffGraph: An Automated Agent-driven Model Merging Framework for In-the-Wild Text-to-Image Generation"
     },
     "v2:arxiv-title:2603.20725": {
       "persist": true,
-      "timestamp": 1796838049.9321904,
+      "timestamp": 1797433661.881171,
       "value": "Premier: Personalized Preference Modulation with Learnable User Embedding in Text-to-Image Generation"
     },
     "v2:arxiv-title:2603.21136": {
       "persist": true,
-      "timestamp": 1796838049.9320846,
+      "timestamp": 1797433661.881071,
       "value": "MS-CustomNet: Controllable Multi-Subject Customization with Hierarchical Relational Semantics"
     },
     "v2:arxiv-title:2603.21295": {
       "persist": true,
-      "timestamp": 1796838049.9321609,
+      "timestamp": 1797433661.8811429,
       "value": "Text-Image Conditioned 3D Generation"
     },
     "v2:arxiv-title:2603.21783": {
       "persist": true,
-      "timestamp": 1796838049.9320138,
+      "timestamp": 1797433661.8810058,
       "value": "SHARP: Spectrum-aware Highly-dynamic Adaptation for Resolution Promotion in Remote Sensing Synthesis"
     },
     "v2:arxiv-title:2603.22041": {
       "persist": true,
-      "timestamp": 1796838049.9320529,
+      "timestamp": 1797433661.8810425,
       "value": "DTVI: Dual-Stage Textual and Visual Intervention for Safe Text-to-Image Generation"
     },
     "v2:arxiv-title:2603.22091": {
       "persist": true,
-      "timestamp": 1796838049.931974,
+      "timestamp": 1797433661.8809524,
       "value": "P-Flow: Prompting Visual Effects Generation"
     },
     "v2:arxiv-title:2603.22228": {
       "persist": true,
-      "timestamp": 1796838049.9319131,
+      "timestamp": 1797433661.8808985,
       "value": "SpatialReward: Verifiable Spatial Reward Modeling for Fine-Grained Spatial Consistency in Text-to-Image Generation"
     },
     "v2:arxiv-title:2603.22943": {
       "persist": true,
-      "timestamp": 1796838049.9321685,
+      "timestamp": 1797433661.88115,
       "value": "PersonalQ: Select, Quantize, and Serve Personalized Diffusion Models for Efficient Inference"
     },
     "v2:arxiv-title:2603.22972": {
       "persist": true,
-      "timestamp": 1796838049.9321983,
+      "timestamp": 1797433661.8811831,
       "value": "WorldMesh: Generating Navigable Multi-Room 3D Scenes via Mesh-Conditioned Image Diffusion"
     },
     "v2:arxiv-title:2603.23140": {
       "persist": true,
-      "timestamp": 1796838049.9319038,
+      "timestamp": 1797433661.8808901,
       "value": "DAK-UCB: Diversity-Aware Prompt Routing for LLMs and Generative Models"
     },
     "v2:arxiv-title:2603.23376": {
       "persist": true,
-      "timestamp": 1796838049.9319906,
+      "timestamp": 1797433661.880984,
       "value": "ABot-PhysWorld: Interactive World Foundation Model for Robotic Manipulation with Physics Alignment"
     },
     "v2:arxiv-title:2603.23491": {
       "persist": true,
-      "timestamp": 1796838049.9319475,
+      "timestamp": 1797433661.8809288,
       "value": "Foveated Diffusion: Efficient Spatially Adaptive Image and Video Generation"
     },
     "v2:arxiv-title:2603.23500": {
       "persist": true,
-      "timestamp": 1796838049.9318829,
+      "timestamp": 1797433661.88088,
       "value": "UniGRPO: Unified Policy Optimization for Reasoning-Driven Visual Generation"
     },
     "v2:arxiv-title:2603.23973": {
       "persist": true,
-      "timestamp": 1796838049.9319823,
+      "timestamp": 1797433661.8809764,
       "value": "SLAT-Phys: Fast Material Property Field Prediction from Structured 3D Latents"
     },
     "v2:arxiv-title:2603.24086": {
       "persist": true,
-      "timestamp": 1796838049.9320922,
+      "timestamp": 1797433661.8810782,
       "value": "LGTM: Training-Free Light-Guided Text-to-Image Diffusion Model via Initial Noise Manipulation"
     },
     "v2:arxiv-title:2603.24570": {
       "persist": true,
-      "timestamp": 1796838049.9319553,
+      "timestamp": 1797433661.8809357,
       "value": "Anti-I2V: Safeguarding your photos from malicious image-to-video generation"
     },
     "v2:arxiv-title:2603.24965": {
       "persist": true,
-      "timestamp": 1796838049.9321756,
+      "timestamp": 1797433661.8811567,
       "value": "Self-Corrected Image Generation with Explainable Latent Rewards"
     },
     "v2:github:advocate99/assetformer": {
       "persist": true,
-      "timestamp": 1796838050.440916,
+      "timestamp": 1797433662.361574,
       "value": {
         "meta": {
           "archived": false,
@@ -1032,7 +1032,7 @@
     },
     "v2:github:aiuniai/unique3d": {
       "persist": true,
-      "timestamp": 1796838056.8572524,
+      "timestamp": 1797433667.0465012,
       "value": {
         "meta": {
           "archived": false,
@@ -1041,7 +1041,7 @@
           "homepage": "https://wukailu.github.io/Unique3D/",
           "license": "MIT",
           "pushed_at": "2025-07-17T21:29:05Z",
-          "stars": 3597
+          "stars": 3599
         },
         "probe": {
           "content_type": "",
@@ -1057,7 +1057,7 @@
     },
     "v2:github:ali-vilab/unianimate-dit": {
       "persist": true,
-      "timestamp": 1796838056.8596592,
+      "timestamp": 1797433666.977585,
       "value": {
         "meta": {
           "archived": false,
@@ -1082,7 +1082,7 @@
     },
     "v2:github:ali-vilab/vace": {
       "persist": true,
-      "timestamp": 1796838057.046113,
+      "timestamp": 1797433667.1423585,
       "value": {
         "meta": {
           "archived": false,
@@ -1091,7 +1091,7 @@
           "homepage": "https://ali-vilab.github.io/VACE-Page/",
           "license": "Apache-2.0",
           "pushed_at": "2025-10-17T05:46:57Z",
-          "stars": 4091
+          "stars": 4101
         },
         "probe": {
           "content_type": "",
@@ -1107,7 +1107,7 @@
     },
     "v2:github:black-forest-labs/flux": {
       "persist": true,
-      "timestamp": 1796838052.3962848,
+      "timestamp": 1797433664.0625277,
       "value": {
         "meta": {
           "archived": false,
@@ -1116,7 +1116,7 @@
           "homepage": "",
           "license": "Apache-2.0",
           "pushed_at": "2025-07-31T13:58:55Z",
-          "stars": 26100
+          "stars": 26110
         },
         "probe": {
           "content_type": "",
@@ -1132,7 +1132,7 @@
     },
     "v2:github:bomingmiao/noisediffusion": {
       "persist": true,
-      "timestamp": 1796838054.748492,
+      "timestamp": 1797433665.5920668,
       "value": {
         "meta": {
           "archived": false,
@@ -1157,7 +1157,7 @@
     },
     "v2:github:bujiazi/bytheway": {
       "persist": true,
-      "timestamp": 1796838051.4412632,
+      "timestamp": 1797433663.021204,
       "value": {
         "meta": {
           "archived": false,
@@ -1182,7 +1182,7 @@
     },
     "v2:github:byliutao/1prompt1story": {
       "persist": true,
-      "timestamp": 1796838054.7457561,
+      "timestamp": 1797433665.6040022,
       "value": {
         "meta": {
           "archived": false,
@@ -1207,7 +1207,7 @@
     },
     "v2:github:bytedance/x-dyna": {
       "persist": true,
-      "timestamp": 1796838062.783154,
+      "timestamp": 1797433667.9189916,
       "value": {
         "meta": {
           "archived": false,
@@ -1232,7 +1232,7 @@
     },
     "v2:github:chao0511/mitune": {
       "persist": true,
-      "timestamp": 1796838053.5086884,
+      "timestamp": 1797433664.7257693,
       "value": {
         "meta": {
           "archived": false,
@@ -1257,7 +1257,7 @@
     },
     "v2:github:flymin/magicdrive-v2": {
       "persist": true,
-      "timestamp": 1796838054.0114348,
+      "timestamp": 1797433665.259775,
       "value": {
         "meta": {
           "archived": false,
@@ -1266,7 +1266,7 @@
           "homepage": "https://gaoruiyuan.com/magicdrive-v2/",
           "license": "AGPL-3.0",
           "pushed_at": "2025-06-26T01:36:37Z",
-          "stars": 726
+          "stars": 724
         },
         "probe": {
           "content_type": "",
@@ -1282,7 +1282,7 @@
     },
     "v2:github:gsunshine/meanflow": {
       "persist": true,
-      "timestamp": 1796838054.0915556,
+      "timestamp": 1797433665.2890923,
       "value": {
         "meta": {
           "archived": false,
@@ -1291,7 +1291,7 @@
           "homepage": "https://arxiv.org/abs/2505.13447",
           "license": "MIT",
           "pushed_at": "2026-03-13T05:29:12Z",
-          "stars": 630
+          "stars": 633
         },
         "probe": {
           "content_type": "",
@@ -1307,7 +1307,7 @@
     },
     "v2:github:intern-nexus/infinite-mobility": {
       "persist": true,
-      "timestamp": 1796838053.7948623,
+      "timestamp": 1797433664.8327923,
       "value": {
         "meta": {
           "archived": false,
@@ -1332,7 +1332,7 @@
     },
     "v2:github:jiangchaokang/vectorworld": {
       "persist": true,
-      "timestamp": 1796838050.4344995,
+      "timestamp": 1797433662.3800533,
       "value": {
         "meta": {
           "archived": false,
@@ -1357,7 +1357,7 @@
     },
     "v2:github:kevin-thu/epona": {
       "persist": true,
-      "timestamp": 1796838052.4002209,
+      "timestamp": 1797433664.075604,
       "value": {
         "meta": {
           "archived": false,
@@ -1382,7 +1382,7 @@
     },
     "v2:github:kovenyu/wonderworld": {
       "persist": true,
-      "timestamp": 1796838058.0252604,
+      "timestamp": 1797433667.6181574,
       "value": {
         "meta": {
           "archived": false,
@@ -1391,7 +1391,7 @@
           "homepage": "",
           "license": "",
           "pushed_at": "2025-04-14T04:52:47Z",
-          "stars": 747
+          "stars": 748
         },
         "probe": {
           "content_type": "",
@@ -1407,7 +1407,7 @@
     },
     "v2:github:liulin815/driveworld-vla": {
       "persist": true,
-      "timestamp": 1796838050.5927646,
+      "timestamp": 1797433662.3722725,
       "value": {
         "meta": {
           "archived": false,
@@ -1432,7 +1432,7 @@
     },
     "v2:github:lizhihao6/sparc3d": {
       "persist": true,
-      "timestamp": 1796838055.9354923,
+      "timestamp": 1797433666.4502861,
       "value": {
         "meta": {
           "archived": false,
@@ -1441,7 +1441,7 @@
           "homepage": "https://lizhihao6.github.io/Sparc3D/",
           "license": "",
           "pushed_at": "2025-06-16T05:29:19Z",
-          "stars": 1367
+          "stars": 1366
         },
         "probe": {
           "content_type": "",
@@ -1457,7 +1457,7 @@
     },
     "v2:github:lmd0311/hermes": {
       "persist": true,
-      "timestamp": 1796838053.0205307,
+      "timestamp": 1797433664.2113676,
       "value": {
         "meta": {
           "archived": false,
@@ -1482,7 +1482,7 @@
     },
     "v2:github:luping-liu/longalign": {
       "persist": true,
-      "timestamp": 1796838053.4623694,
+      "timestamp": 1797433664.6806974,
       "value": {
         "meta": {
           "archived": false,
@@ -1507,7 +1507,7 @@
     },
     "v2:github:microsoft/trellis": {
       "persist": true,
-      "timestamp": 1796838056.5283604,
+      "timestamp": 1797433666.7314389,
       "value": {
         "meta": {
           "archived": false,
@@ -1516,7 +1516,7 @@
           "homepage": "https://trellis3d.github.io",
           "license": "MIT",
           "pushed_at": "2026-10-27T05:03:08Z",
-          "stars": 14521
+          "stars": 14580
         },
         "probe": {
           "content_type": "",
@@ -1532,7 +1532,7 @@
     },
     "v2:github:nktoan/h-edit": {
       "persist": true,
-      "timestamp": 1796838053.0034864,
+      "timestamp": 1797433664.1650746,
       "value": {
         "meta": {
           "archived": false,
@@ -1557,7 +1557,7 @@
     },
     "v2:github:nvidia/cosmos": {
       "persist": true,
-      "timestamp": 1796838051.4134016,
+      "timestamp": 1797433663.0403168,
       "value": {
         "meta": {
           "archived": false,
@@ -1565,8 +1565,8 @@
           "full_name": "NVIDIA/cosmos",
           "homepage": "https://www.nvidia.com/en-us/ai/cosmos/",
           "license": "NOASSERTION",
-          "pushed_at": "2026-12-09T09:56:05Z",
-          "stars": 12577
+          "pushed_at": "2026-12-16T10:43:16Z",
+          "stars": 12620
         },
         "probe": {
           "content_type": "",
@@ -1582,7 +1582,7 @@
     },
     "v2:github:nvlabs/sana": {
       "persist": true,
-      "timestamp": 1796838055.4094965,
+      "timestamp": 1797433666.098206,
       "value": {
         "meta": {
           "archived": false,
@@ -1590,8 +1590,8 @@
           "full_name": "NVlabs/Sana",
           "homepage": "https://nvlabs.github.io/Sana/docs/",
           "license": "Apache-2.0",
-          "pushed_at": "2026-12-09T07:01:58Z",
-          "stars": 10010
+          "pushed_at": "2026-12-11T03:05:46Z",
+          "stars": 10042
         },
         "probe": {
           "content_type": "",
@@ -1607,7 +1607,7 @@
     },
     "v2:github:octree-nn/octfusion": {
       "persist": true,
-      "timestamp": 1796838054.746964,
+      "timestamp": 1797433665.5939338,
       "value": {
         "meta": {
           "archived": false,
@@ -1632,7 +1632,7 @@
     },
     "v2:github:penghtyx/era3d": {
       "persist": true,
-      "timestamp": 1796838052.3979,
+      "timestamp": 1797433664.0834227,
       "value": {
         "meta": {
           "archived": false,
@@ -1641,7 +1641,7 @@
           "homepage": "",
           "license": "AGPL-3.0",
           "pushed_at": "2024-12-09T05:41:15Z",
-          "stars": 650
+          "stars": 651
         },
         "probe": {
           "content_type": "",
@@ -1657,7 +1657,7 @@
     },
     "v2:github:pittisl/phyt2v": {
       "persist": true,
-      "timestamp": 1796838054.850675,
+      "timestamp": 1797433666.001868,
       "value": {
         "meta": {
           "archived": false,
@@ -1682,7 +1682,7 @@
     },
     "v2:github:pixart-alpha/pixart-sigma": {
       "persist": true,
-      "timestamp": 1796838054.7688408,
+      "timestamp": 1797433665.9893029,
       "value": {
         "meta": {
           "archived": false,
@@ -1691,7 +1691,7 @@
           "homepage": "https://pixart-alpha.github.io/PixArt-sigma-project/",
           "license": "Apache-2.0",
           "pushed_at": "2024-10-31T01:20:19Z",
-          "stars": 1944
+          "stars": 1943
         },
         "probe": {
           "content_type": "",
@@ -1707,7 +1707,7 @@
     },
     "v2:github:pku-yuangroup/consisid": {
       "persist": true,
-      "timestamp": 1796838051.360156,
+      "timestamp": 1797433663.056013,
       "value": {
         "meta": {
           "archived": false,
@@ -1716,7 +1716,7 @@
           "homepage": "https://pku-yuangroup.github.io/ConsisID/",
           "license": "Apache-2.0",
           "pushed_at": "2026-04-14T03:25:24Z",
-          "stars": 866
+          "stars": 867
         },
         "probe": {
           "content_type": "",
@@ -1732,7 +1732,7 @@
     },
     "v2:github:qwenlm/qwen-image": {
       "persist": true,
-      "timestamp": 1796838055.2871103,
+      "timestamp": 1797433665.9878163,
       "value": {
         "meta": {
           "archived": false,
@@ -1741,7 +1741,7 @@
           "homepage": "",
           "license": "Apache-2.0",
           "pushed_at": "2026-02-10T07:37:37Z",
-          "stars": 8531
+          "stars": 8540
         },
         "probe": {
           "content_type": "",
@@ -1757,7 +1757,7 @@
     },
     "v2:github:showlab/d-ar": {
       "persist": true,
-      "timestamp": 1796838051.450321,
+      "timestamp": 1797433663.0424545,
       "value": {
         "meta": {
           "archived": false,
@@ -1782,7 +1782,7 @@
     },
     "v2:github:skyworkai/matrix-game": {
       "persist": true,
-      "timestamp": 1796838054.080653,
+      "timestamp": 1797433665.229325,
       "value": {
         "meta": {
           "archived": false,
@@ -1791,7 +1791,7 @@
           "homepage": "https://matrix-game-v4-0.github.io/page/",
           "license": "MIT",
           "pushed_at": "2026-10-29T02:26:29Z",
-          "stars": 3047
+          "stars": 3060
         },
         "probe": {
           "content_type": "",
@@ -1807,7 +1807,7 @@
     },
     "v2:github:stepfun-ai/step-video-t2v": {
       "persist": true,
-      "timestamp": 1796838056.020453,
+      "timestamp": 1797433666.5369437,
       "value": {
         "meta": {
           "archived": false,
@@ -1832,7 +1832,7 @@
     },
     "v2:github:tencent-hunyuan/flashvdm": {
       "persist": true,
-      "timestamp": 1796838057.0257611,
+      "timestamp": 1797433667.1013668,
       "value": {
         "meta": {
           "archived": false,
@@ -1841,7 +1841,7 @@
           "homepage": "",
           "license": "NOASSERTION",
           "pushed_at": "2026-03-13T02:55:53Z",
-          "stars": 341
+          "stars": 342
         },
         "probe": {
           "content_type": "",
@@ -1857,7 +1857,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuan3d-2": {
       "persist": true,
-      "timestamp": 1796838052.8963485,
+      "timestamp": 1797433664.3211043,
       "value": {
         "meta": {
           "archived": false,
@@ -1866,7 +1866,7 @@
           "homepage": "https://3d.hunyuan.tencent.com/",
           "license": "NOASSERTION",
           "pushed_at": "2025-10-28T09:58:12Z",
-          "stars": 15728
+          "stars": 15886
         },
         "probe": {
           "content_type": "",
@@ -1882,7 +1882,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuan3d-2.1": {
       "persist": true,
-      "timestamp": 1796838052.911683,
+      "timestamp": 1797433664.1484475,
       "value": {
         "meta": {
           "archived": false,
@@ -1891,7 +1891,7 @@
           "homepage": "https://3d.hunyuan.tencent.com/",
           "license": "NOASSERTION",
           "pushed_at": "2025-10-17T10:10:07Z",
-          "stars": 4694
+          "stars": 4763
         },
         "probe": {
           "content_type": "",
@@ -1907,7 +1907,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuanimage-3.0": {
       "persist": true,
-      "timestamp": 1796838052.9865303,
+      "timestamp": 1797433664.3412516,
       "value": {
         "meta": {
           "archived": false,
@@ -1916,7 +1916,7 @@
           "homepage": "https://hunyuan.tencent.com/image",
           "license": "NOASSERTION",
           "pushed_at": "2026-06-23T13:12:44Z",
-          "stars": 3318
+          "stars": 3320
         },
         "probe": {
           "content_type": "",
@@ -1932,7 +1932,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuanvideo": {
       "persist": true,
-      "timestamp": 1796838053.0015879,
+      "timestamp": 1797433664.4333756,
       "value": {
         "meta": {
           "archived": false,
@@ -1941,7 +1941,7 @@
           "homepage": "https://aivideo.hunyuan.tencent.com",
           "license": "NOASSERTION",
           "pushed_at": "2026-10-08T08:57:37Z",
-          "stars": 12886
+          "stars": 12911
         },
         "probe": {
           "content_type": "",
@@ -1957,7 +1957,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuanvideo-1.5": {
       "persist": true,
-      "timestamp": 1796838053.0227964,
+      "timestamp": 1797433664.4138806,
       "value": {
         "meta": {
           "archived": false,
@@ -1966,7 +1966,7 @@
           "homepage": "https://hunyuan.tencent.com/video/zh?tabIndex=0",
           "license": "NOASSERTION",
           "pushed_at": "2026-04-10T06:14:59Z",
-          "stars": 4632
+          "stars": 4635
         },
         "probe": {
           "content_type": "",
@@ -1982,7 +1982,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuanvideo-i2v": {
       "persist": true,
-      "timestamp": 1796838052.9565947,
+      "timestamp": 1797433664.4000337,
       "value": {
         "meta": {
           "archived": false,
@@ -1991,7 +1991,7 @@
           "homepage": "https://video.hunyuan.tencent.com/",
           "license": "NOASSERTION",
           "pushed_at": "2026-04-07T06:13:09Z",
-          "stars": 1859
+          "stars": 1860
         },
         "probe": {
           "content_type": "",
@@ -2007,7 +2007,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuanworld-1.0": {
       "persist": true,
-      "timestamp": 1796838053.492599,
+      "timestamp": 1797433664.5607464,
       "value": {
         "meta": {
           "archived": false,
@@ -2016,7 +2016,7 @@
           "homepage": "https://3d.hunyuan.tencent.com/sceneTo3D",
           "license": "NOASSERTION",
           "pushed_at": "2026-04-15T17:27:25Z",
-          "stars": 3007
+          "stars": 3027
         },
         "probe": {
           "content_type": "",
@@ -2032,7 +2032,7 @@
     },
     "v2:github:tencent-hunyuan/hunyuanworld-voyager": {
       "persist": true,
-      "timestamp": 1796838057.353686,
+      "timestamp": 1797433667.213505,
       "value": {
         "meta": {
           "archived": false,
@@ -2041,7 +2041,7 @@
           "homepage": "https://3d-models.hunyuan.tencent.com/world/",
           "license": "NOASSERTION",
           "pushed_at": "2026-11-25T06:01:05Z",
-          "stars": 1617
+          "stars": 1618
         },
         "probe": {
           "content_type": "",
@@ -2057,7 +2057,7 @@
     },
     "v2:github:tencent-hunyuan/hy-worldplay": {
       "persist": true,
-      "timestamp": 1796838053.4421682,
+      "timestamp": 1797433664.5463054,
       "value": {
         "meta": {
           "archived": false,
@@ -2066,7 +2066,7 @@
           "homepage": "https://3d-models.hunyuan.tencent.com/world/",
           "license": "NOASSERTION",
           "pushed_at": "2026-11-25T05:55:53Z",
-          "stars": 1645
+          "stars": 1649
         },
         "probe": {
           "content_type": "",
@@ -2082,7 +2082,7 @@
     },
     "v2:github:tencent-hunyuan/ifsq": {
       "persist": true,
-      "timestamp": 1796838050.8114476,
+      "timestamp": 1797433662.551084,
       "value": {
         "meta": {
           "archived": false,
@@ -2107,7 +2107,7 @@
     },
     "v2:github:tencentarc/instantmesh": {
       "persist": true,
-      "timestamp": 1796838053.4577672,
+      "timestamp": 1797433664.8704815,
       "value": {
         "meta": {
           "archived": false,
@@ -2116,7 +2116,7 @@
           "homepage": "",
           "license": "Apache-2.0",
           "pushed_at": "2025-01-03T09:09:13Z",
-          "stars": 4640
+          "stars": 4656
         },
         "probe": {
           "content_type": "",
@@ -2132,7 +2132,7 @@
     },
     "v2:github:thudm/cogvideo": {
       "persist": true,
-      "timestamp": 1796838051.644595,
+      "timestamp": 1797433663.679874,
       "value": {
         "meta": {
           "archived": false,
@@ -2141,7 +2141,7 @@
           "homepage": "",
           "license": "Apache-2.0",
           "pushed_at": "2025-11-04T11:19:04Z",
-          "stars": 13257
+          "stars": 13385
         },
         "probe": {
           "content_type": "",
@@ -2157,7 +2157,7 @@
     },
     "v2:github:ucaszyp/world4drive": {
       "persist": true,
-      "timestamp": 1796838062.7331204,
+      "timestamp": 1797433667.592795,
       "value": {
         "meta": {
           "archived": false,
@@ -2182,7 +2182,7 @@
     },
     "v2:github:vast-ai-research/triposr": {
       "persist": true,
-      "timestamp": 1796838056.680606,
+      "timestamp": 1797433666.7979774,
       "value": {
         "meta": {
           "archived": false,
@@ -2191,7 +2191,7 @@
           "homepage": "https://www.tripo3d.ai/research/triposr",
           "license": "MIT",
           "pushed_at": "2026-06-04T07:11:09Z",
-          "stars": 7633
+          "stars": 7692
         },
         "probe": {
           "content_type": "",
@@ -2207,7 +2207,7 @@
     },
     "v2:github:wan-video/wan2.1": {
       "persist": true,
-      "timestamp": 1796838057.383405,
+      "timestamp": 1797433667.3512106,
       "value": {
         "meta": {
           "archived": false,
@@ -2216,7 +2216,7 @@
           "homepage": "https://wan.video",
           "license": "Apache-2.0",
           "pushed_at": "2026-03-05T09:38:07Z",
-          "stars": 17595
+          "stars": 17662
         },
         "probe": {
           "content_type": "",
@@ -2232,7 +2232,7 @@
     },
     "v2:github:waymo-research/waymax": {
       "persist": true,
-      "timestamp": 1796838057.4046605,
+      "timestamp": 1797433667.3713024,
       "value": {
         "meta": {
           "archived": false,
@@ -2241,7 +2241,7 @@
           "homepage": "",
           "license": "NOASSERTION",
           "pushed_at": "2025-10-23T04:29:20Z",
-          "stars": 1124
+          "stars": 1125
         },
         "probe": {
           "content_type": "",
@@ -2257,7 +2257,7 @@
     },
     "v2:github:xiaolul2/dynflowdrive": {
       "persist": true,
-      "timestamp": 1796838050.6114523,
+      "timestamp": 1797433662.4380388,
       "value": {
         "meta": {
           "archived": false,
@@ -2282,7 +2282,7 @@
     },
     "v2:github:zechao-guan/topodit-3d": {
       "persist": true,
-      "timestamp": 1796838056.310526,
+      "timestamp": 1797433666.6436424,
       "value": {
         "meta": {
           "archived": false,
@@ -2307,7 +2307,7 @@
     },
     "v2:github:zhenglinzhou/its3d": {
       "persist": true,
-      "timestamp": 1796838053.5876954,
+      "timestamp": 1797433664.8400724,
       "value": {
         "meta": {
           "archived": false,
@@ -2332,7 +2332,7 @@
     },
     "v2:http:https://3d-models.hunyuan.tencent.com/world/": {
       "persist": true,
-      "timestamp": 1796838054.3907607,
+      "timestamp": 1797433665.2345572,
       "value": {
         "content_type": "text/html",
         "etag": "\"919055d19c16e6b3cebc74e8a9df72df\"",
@@ -2346,7 +2346,7 @@
     },
     "v2:http:https://ali-vilab.github.io/VACE-Page/": {
       "persist": true,
-      "timestamp": 1796838057.2316718,
+      "timestamp": 1797433667.2533631,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"68f1bf34-a42d\"",
@@ -2360,7 +2360,7 @@
     },
     "v2:http:https://articulate-anymesh.github.io": {
       "persist": true,
-      "timestamp": 1796838050.9917943,
+      "timestamp": 1797433662.79426,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"67a2d5e3-6183\"",
@@ -2374,7 +2374,7 @@
     },
     "v2:http:https://arxiv.org/abs/2310.08710": {
       "persist": true,
-      "timestamp": 1796838056.9303243,
+      "timestamp": 1797433667.0730407,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2388,7 +2388,7 @@
     },
     "v2:http:https://arxiv.org/abs/2310.12945": {
       "persist": true,
-      "timestamp": 1796838050.7496011,
+      "timestamp": 1797433662.6035347,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2402,7 +2402,7 @@
     },
     "v2:http:https://arxiv.org/abs/2403.02151": {
       "persist": true,
-      "timestamp": 1796838056.2083678,
+      "timestamp": 1797433666.4769754,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2416,7 +2416,7 @@
     },
     "v2:http:https://arxiv.org/abs/2403.03206": {
       "persist": true,
-      "timestamp": 1796838051.7140856,
+      "timestamp": 1797433663.7377727,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2430,7 +2430,7 @@
     },
     "v2:http:https://arxiv.org/abs/2403.04692": {
       "persist": true,
-      "timestamp": 1796838054.3882194,
+      "timestamp": 1797433665.6151385,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2444,7 +2444,7 @@
     },
     "v2:http:https://arxiv.org/abs/2403.06845": {
       "persist": true,
-      "timestamp": 1796838051.2872517,
+      "timestamp": 1797433663.0725412,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2458,7 +2458,7 @@
     },
     "v2:http:https://arxiv.org/abs/2403.15698": {
       "persist": true,
-      "timestamp": 1796838055.1828194,
+      "timestamp": 1797433666.084606,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2472,7 +2472,7 @@
     },
     "v2:http:https://arxiv.org/abs/2404.07191": {
       "persist": true,
-      "timestamp": 1796838053.0812411,
+      "timestamp": 1797433664.4994206,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2486,7 +2486,7 @@
     },
     "v2:http:https://arxiv.org/abs/2405.11616": {
       "persist": true,
-      "timestamp": 1796838051.6939425,
+      "timestamp": 1797433663.7311308,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2500,7 +2500,7 @@
     },
     "v2:http:https://arxiv.org/abs/2405.20343": {
       "persist": true,
-      "timestamp": 1796838056.3856444,
+      "timestamp": 1797433666.6836526,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2514,7 +2514,7 @@
     },
     "v2:http:https://arxiv.org/abs/2405.20759": {
       "persist": true,
-      "timestamp": 1796838053.0709043,
+      "timestamp": 1797433664.3756652,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2528,7 +2528,7 @@
     },
     "v2:http:https://arxiv.org/abs/2406.03293": {
       "persist": true,
-      "timestamp": 1796838055.791002,
+      "timestamp": 1797433666.2988646,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2542,7 +2542,7 @@
     },
     "v2:http:https://arxiv.org/abs/2406.05641": {
       "persist": true,
-      "timestamp": 1796838054.3077667,
+      "timestamp": 1797433665.3179858,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2556,7 +2556,7 @@
     },
     "v2:http:https://arxiv.org/abs/2406.05814": {
       "persist": true,
-      "timestamp": 1796838055.8488674,
+      "timestamp": 1797433666.32929,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2570,7 +2570,7 @@
     },
     "v2:http:https://arxiv.org/abs/2406.10210": {
       "persist": true,
-      "timestamp": 1796838053.628941,
+      "timestamp": 1797433664.8955903,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2584,7 +2584,7 @@
     },
     "v2:http:https://arxiv.org/abs/2407.14979": {
       "persist": true,
-      "timestamp": 1796838054.980124,
+      "timestamp": 1797433665.7652988,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2598,7 +2598,7 @@
     },
     "v2:http:https://arxiv.org/abs/2408.06072": {
       "persist": true,
-      "timestamp": 1796838050.9088528,
+      "timestamp": 1797433662.6829035,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2612,7 +2612,7 @@
     },
     "v2:http:https://arxiv.org/abs/2408.14732": {
       "persist": true,
-      "timestamp": 1796838054.1480072,
+      "timestamp": 1797433665.1216662,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2626,7 +2626,7 @@
     },
     "v2:http:https://arxiv.org/abs/2408.14837": {
       "persist": true,
-      "timestamp": 1796838051.1216536,
+      "timestamp": 1797433662.9153187,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2640,7 +2640,7 @@
     },
     "v2:http:https://arxiv.org/abs/2409.05463": {
       "persist": true,
-      "timestamp": 1796838051.3444378,
+      "timestamp": 1797433663.0734832,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2654,7 +2654,7 @@
     },
     "v2:http:https://arxiv.org/abs/2409.08215": {
       "persist": true,
-      "timestamp": 1796838053.627886,
+      "timestamp": 1797433664.890971,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2668,7 +2668,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.01295": {
       "persist": true,
-      "timestamp": 1796838053.49901,
+      "timestamp": 1797433664.595561,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2682,7 +2682,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.01699": {
       "persist": true,
-      "timestamp": 1796838050.758656,
+      "timestamp": 1797433662.6065385,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2696,7 +2696,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.05954": {
       "persist": true,
-      "timestamp": 1796838054.7955902,
+      "timestamp": 1797433665.6370285,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2710,7 +2710,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.08261": {
       "persist": true,
-      "timestamp": 1796838053.7967744,
+      "timestamp": 1797433664.92463,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2724,7 +2724,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.10306": {
       "persist": true,
-      "timestamp": 1796838050.8283772,
+      "timestamp": 1797433662.6479897,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2738,7 +2738,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.10629": {
       "persist": true,
-      "timestamp": 1796838054.9609735,
+      "timestamp": 1797433665.829026,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2752,7 +2752,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.11817": {
       "persist": true,
-      "timestamp": 1796838053.0540726,
+      "timestamp": 1797433664.3347864,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2766,7 +2766,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.13863": {
       "persist": true,
-      "timestamp": 1796838051.706976,
+      "timestamp": 1797433663.727052,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2780,7 +2780,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.16719": {
       "persist": true,
-      "timestamp": 1796838054.8492317,
+      "timestamp": 1797433665.6380758,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2794,7 +2794,7 @@
     },
     "v2:http:https://arxiv.org/abs/2410.18084": {
       "persist": true,
-      "timestamp": 1796838051.5714574,
+      "timestamp": 1797433663.7070653,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2808,7 +2808,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.00769": {
       "persist": true,
-      "timestamp": 1796838052.4604685,
+      "timestamp": 1797433663.8319514,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2822,7 +2822,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.04989": {
       "persist": true,
-      "timestamp": 1796838055.3462148,
+      "timestamp": 1797433666.1033974,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2836,7 +2836,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.11252": {
       "persist": true,
-      "timestamp": 1796838051.4585984,
+      "timestamp": 1797433663.111864,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2850,7 +2850,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.13807": {
       "persist": true,
-      "timestamp": 1796838053.6364515,
+      "timestamp": 1797433664.8973198,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2864,7 +2864,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.15236": {
       "persist": true,
-      "timestamp": 1796838055.7750142,
+      "timestamp": 1797433666.291813,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2878,7 +2878,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.16443": {
       "persist": true,
-      "timestamp": 1796838055.57938,
+      "timestamp": 1797433666.1743186,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2892,7 +2892,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.16503": {
       "persist": true,
-      "timestamp": 1796838054.0839689,
+      "timestamp": 1797433665.057717,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2906,7 +2906,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.17440": {
       "persist": true,
-      "timestamp": 1796838050.9639213,
+      "timestamp": 1797433662.717059,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2920,7 +2920,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.17592": {
       "persist": true,
-      "timestamp": 1796838056.7468927,
+      "timestamp": 1797433666.823547,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2934,7 +2934,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.17697": {
       "persist": true,
-      "timestamp": 1796838055.5940626,
+      "timestamp": 1797433666.2035785,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2948,7 +2948,7 @@
     },
     "v2:http:https://arxiv.org/abs/2411.18159": {
       "persist": true,
-      "timestamp": 1796838056.2563312,
+      "timestamp": 1797433666.5765355,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2962,7 +2962,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.00596": {
       "persist": true,
-      "timestamp": 1796838054.3811724,
+      "timestamp": 1797433665.3404765,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2976,7 +2976,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.01506": {
       "persist": true,
-      "timestamp": 1796838056.0677488,
+      "timestamp": 1797433666.3708878,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -2990,7 +2990,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.02168": {
       "persist": true,
-      "timestamp": 1796838052.458412,
+      "timestamp": 1797433663.8201442,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3004,7 +3004,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.02193": {
       "persist": true,
-      "timestamp": 1796838053.56587,
+      "timestamp": 1797433664.8612196,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3018,7 +3018,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.02912": {
       "persist": true,
-      "timestamp": 1796838055.390393,
+      "timestamp": 1797433666.1156495,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3032,7 +3032,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.03603": {
       "persist": true,
-      "timestamp": 1796838052.6110187,
+      "timestamp": 1797433664.1072598,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3046,7 +3046,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.05435": {
       "persist": true,
-      "timestamp": 1796838056.456602,
+      "timestamp": 1797433666.6803021,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3060,7 +3060,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.05818": {
       "persist": true,
-      "timestamp": 1796838055.4580421,
+      "timestamp": 1797433666.1336823,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3074,7 +3074,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.05848": {
       "persist": true,
-      "timestamp": 1796838053.9668174,
+      "timestamp": 1797433665.0063818,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3088,7 +3088,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.09283": {
       "persist": true,
-      "timestamp": 1796838053.0850122,
+      "timestamp": 1797433664.4294648,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3102,7 +3102,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.09619": {
       "persist": true,
-      "timestamp": 1796838055.476314,
+      "timestamp": 1797433666.14263,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3116,7 +3116,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.09856": {
       "persist": true,
-      "timestamp": 1796838053.583499,
+      "timestamp": 1797433664.862341,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3130,7 +3130,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.11198": {
       "persist": true,
-      "timestamp": 1796838052.4736655,
+      "timestamp": 1797433663.8267949,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3144,7 +3144,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.11596": {
       "persist": true,
-      "timestamp": 1796838053.8682756,
+      "timestamp": 1797433664.9509432,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3158,7 +3158,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.13188": {
       "persist": true,
-      "timestamp": 1796838055.6488123,
+      "timestamp": 1797433666.2363722,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3172,7 +3172,7 @@
     },
     "v2:http:https://arxiv.org/abs/2412.21117": {
       "persist": true,
-      "timestamp": 1796838054.857873,
+      "timestamp": 1797433665.6482904,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3186,7 +3186,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.03006": {
       "persist": true,
-      "timestamp": 1796838056.0922203,
+      "timestamp": 1797433666.3478212,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3200,7 +3200,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.03059": {
       "persist": true,
-      "timestamp": 1796838055.8431375,
+      "timestamp": 1797433666.3189347,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3214,7 +3214,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.03575": {
       "persist": true,
-      "timestamp": 1796838051.013466,
+      "timestamp": 1797433662.714785,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3228,7 +3228,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.06481": {
       "persist": true,
-      "timestamp": 1796838051.7790163,
+      "timestamp": 1797433663.7404327,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3242,7 +3242,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.07647": {
       "persist": true,
-      "timestamp": 1796838050.8569026,
+      "timestamp": 1797433662.644565,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3256,7 +3256,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.08325": {
       "persist": true,
-      "timestamp": 1796838052.4064043,
+      "timestamp": 1797433663.7718394,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3270,7 +3270,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.10021": {
       "persist": true,
-      "timestamp": 1796838062.338825,
+      "timestamp": 1797433667.5695639,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3284,7 +3284,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.12202": {
       "persist": true,
-      "timestamp": 1796838052.5117884,
+      "timestamp": 1797433663.9807813,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3298,7 +3298,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.12910": {
       "persist": true,
-      "timestamp": 1796838054.4369829,
+      "timestamp": 1797433665.6311755,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3312,7 +3312,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.13554": {
       "persist": true,
-      "timestamp": 1796838054.1983662,
+      "timestamp": 1797433665.2616282,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3326,7 +3326,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.14729": {
       "persist": true,
-      "timestamp": 1796838052.4559925,
+      "timestamp": 1797433663.8448718,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3340,7 +3340,7 @@
     },
     "v2:http:https://arxiv.org/abs/2501.18427": {
       "persist": true,
-      "timestamp": 1796838054.97381,
+      "timestamp": 1797433665.8146124,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3354,7 +3354,7 @@
     },
     "v2:http:https://arxiv.org/abs/2502.01061": {
       "persist": true,
-      "timestamp": 1796838054.1558366,
+      "timestamp": 1797433665.1959417,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3368,7 +3368,7 @@
     },
     "v2:http:https://arxiv.org/abs/2502.02590": {
       "persist": true,
-      "timestamp": 1796838050.8239253,
+      "timestamp": 1797433662.6540277,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3382,7 +3382,7 @@
     },
     "v2:http:https://arxiv.org/abs/2502.06145": {
       "persist": true,
-      "timestamp": 1796838050.7878692,
+      "timestamp": 1797433662.6268775,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3396,7 +3396,7 @@
     },
     "v2:http:https://arxiv.org/abs/2502.10248": {
       "persist": true,
-      "timestamp": 1796838055.6015399,
+      "timestamp": 1797433666.2012079,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3410,7 +3410,7 @@
     },
     "v2:http:https://arxiv.org/abs/2502.10675": {
       "persist": true,
-      "timestamp": 1796838052.5235608,
+      "timestamp": 1797433663.856791,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3424,7 +3424,7 @@
     },
     "v2:http:https://arxiv.org/abs/2502.12456": {
       "persist": true,
-      "timestamp": 1796838054.0421965,
+      "timestamp": 1797433665.090897,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3438,7 +3438,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.02187": {
       "persist": true,
-      "timestamp": 1796838052.520026,
+      "timestamp": 1797433663.8502908,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3452,7 +3452,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.07598": {
       "persist": true,
-      "timestamp": 1796838056.700549,
+      "timestamp": 1797433666.8171563,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3466,7 +3466,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.08594": {
       "persist": true,
-      "timestamp": 1796838050.740051,
+      "timestamp": 1797433662.6046607,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3480,7 +3480,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.13424": {
       "persist": true,
-      "timestamp": 1796838053.052256,
+      "timestamp": 1797433664.3516216,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3494,7 +3494,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.13479": {
       "persist": true,
-      "timestamp": 1796838051.5698225,
+      "timestamp": 1797433663.7040465,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3508,7 +3508,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.14445": {
       "persist": true,
-      "timestamp": 1796838050.8391736,
+      "timestamp": 1797433662.6416214,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3522,7 +3522,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.15855": {
       "persist": true,
-      "timestamp": 1796838056.9270222,
+      "timestamp": 1797433666.8840034,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3536,7 +3536,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.16302": {
       "persist": true,
-      "timestamp": 1796838056.5976653,
+      "timestamp": 1797433666.766873,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3550,7 +3550,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.16375": {
       "persist": true,
-      "timestamp": 1796838054.1018786,
+      "timestamp": 1797433665.1254652,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3564,7 +3564,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.16420": {
       "persist": true,
-      "timestamp": 1796838055.6657014,
+      "timestamp": 1797433666.2562563,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3578,7 +3578,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.18324": {
       "persist": true,
-      "timestamp": 1796838054.443205,
+      "timestamp": 1797433665.608627,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3592,7 +3592,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.18476": {
       "persist": true,
-      "timestamp": 1796838052.5263758,
+      "timestamp": 1797433663.8217282,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3606,7 +3606,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.18938": {
       "persist": true,
-      "timestamp": 1796838050.7466793,
+      "timestamp": 1797433662.6085947,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3620,7 +3620,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.19897": {
       "persist": true,
-      "timestamp": 1796838055.02465,
+      "timestamp": 1797433665.8354871,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3634,7 +3634,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.20314": {
       "persist": true,
-      "timestamp": 1796838056.9096005,
+      "timestamp": 1797433667.006937,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3648,7 +3648,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.21732": {
       "persist": true,
-      "timestamp": 1796838055.5293405,
+      "timestamp": 1797433666.1769369,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3662,7 +3662,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.21781": {
       "persist": true,
-      "timestamp": 1796838056.8613873,
+      "timestamp": 1797433666.8438594,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3676,7 +3676,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.22231": {
       "persist": true,
-      "timestamp": 1796838050.8968098,
+      "timestamp": 1797433662.6722648,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3690,7 +3690,7 @@
     },
     "v2:http:https://arxiv.org/abs/2503.23284": {
       "persist": true,
-      "timestamp": 1796838055.4568052,
+      "timestamp": 1797433666.1302822,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3704,7 +3704,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.01724": {
       "persist": true,
-      "timestamp": 1796838051.2594373,
+      "timestamp": 1797433663.046892,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3718,7 +3718,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.06752": {
       "persist": true,
-      "timestamp": 1796838050.9445248,
+      "timestamp": 1797433662.674783,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3732,7 +3732,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.06861": {
       "persist": true,
-      "timestamp": 1796838051.6385794,
+      "timestamp": 1797433663.7053995,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3746,7 +3746,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.08685": {
       "persist": true,
-      "timestamp": 1796838055.2004528,
+      "timestamp": 1797433666.0867271,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3760,7 +3760,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.09975": {
       "persist": true,
-      "timestamp": 1796838054.1386447,
+      "timestamp": 1797433665.1661658,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3774,7 +3774,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.11289": {
       "persist": true,
-      "timestamp": 1796838056.3930905,
+      "timestamp": 1797433666.6393745,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3788,7 +3788,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.11346": {
       "persist": true,
-      "timestamp": 1796838055.2929091,
+      "timestamp": 1797433666.0834634,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3802,7 +3802,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.11739": {
       "persist": true,
-      "timestamp": 1796838054.8993416,
+      "timestamp": 1797433665.7168982,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3816,7 +3816,7 @@
     },
     "v2:http:https://arxiv.org/abs/2504.12369": {
       "persist": true,
-      "timestamp": 1796838062.294369,
+      "timestamp": 1797433667.3740835,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3830,7 +3830,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.02648": {
       "persist": true,
-      "timestamp": 1796838053.7432559,
+      "timestamp": 1797433664.9042482,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3844,7 +3844,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.02836": {
       "persist": true,
-      "timestamp": 1796838055.0920546,
+      "timestamp": 1797433665.936343,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3858,7 +3858,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.04622": {
       "persist": true,
-      "timestamp": 1796838054.7532618,
+      "timestamp": 1797433665.6283436,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3872,7 +3872,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.09140": {
       "persist": true,
-      "timestamp": 1796838055.951096,
+      "timestamp": 1797433666.3260703,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3886,7 +3886,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.13447": {
       "persist": true,
-      "timestamp": 1796838053.6807003,
+      "timestamp": 1797433664.9143016,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3900,7 +3900,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.14521": {
       "persist": true,
-      "timestamp": 1796838055.5252323,
+      "timestamp": 1797433666.1646245,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3914,7 +3914,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.20287": {
       "persist": true,
-      "timestamp": 1796838053.924651,
+      "timestamp": 1797433664.981857,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3928,7 +3928,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.21070": {
       "persist": true,
-      "timestamp": 1796838050.4264455,
+      "timestamp": 1797433662.3098145,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3942,7 +3942,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.21960": {
       "persist": true,
-      "timestamp": 1796838054.2740133,
+      "timestamp": 1797433665.3357809,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3956,7 +3956,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.23660": {
       "persist": true,
-      "timestamp": 1796838051.0118015,
+      "timestamp": 1797433662.744473,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3970,7 +3970,7 @@
     },
     "v2:http:https://arxiv.org/abs/2505.24877": {
       "persist": true,
-      "timestamp": 1796838050.7565312,
+      "timestamp": 1797433662.6133206,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3984,7 +3984,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.02459": {
       "persist": true,
-      "timestamp": 1796838054.9014099,
+      "timestamp": 1797433665.804781,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -3998,7 +3998,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.04225": {
       "persist": true,
-      "timestamp": 1796838056.9359066,
+      "timestamp": 1797433666.9124293,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4012,7 +4012,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.05341": {
       "persist": true,
-      "timestamp": 1796838051.1682153,
+      "timestamp": 1797433663.02299,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4026,7 +4026,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.05573": {
       "persist": true,
-      "timestamp": 1796838054.3398376,
+      "timestamp": 1797433665.3347447,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4040,7 +4040,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.07932": {
       "persist": true,
-      "timestamp": 1796838055.5531957,
+      "timestamp": 1797433666.2023425,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4054,7 +4054,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.09113": {
       "persist": true,
-      "timestamp": 1796838055.2488017,
+      "timestamp": 1797433666.0881333,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4068,7 +4068,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.16504": {
       "persist": true,
-      "timestamp": 1796838052.5422664,
+      "timestamp": 1797433663.9652781,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4082,7 +4082,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.17074": {
       "persist": true,
-      "timestamp": 1796838050.8268683,
+      "timestamp": 1797433662.6437159,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4108,7 +4108,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.18701": {
       "persist": true,
-      "timestamp": 1796838053.6594403,
+      "timestamp": 1797433664.8990643,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4122,7 +4122,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.20590": {
       "persist": true,
-      "timestamp": 1796838057.0335946,
+      "timestamp": 1797433667.1196964,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4136,7 +4136,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.22291": {
       "persist": true,
-      "timestamp": 1796838054.9671822,
+      "timestamp": 1797433665.8108912,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4150,7 +4150,7 @@
     },
     "v2:http:https://arxiv.org/abs/2506.24113": {
       "persist": true,
-      "timestamp": 1796838051.618467,
+      "timestamp": 1797433663.744913,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4164,7 +4164,7 @@
     },
     "v2:http:https://arxiv.org/abs/2507.00603": {
       "persist": true,
-      "timestamp": 1796838062.3033397,
+      "timestamp": 1797433667.2931561,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4178,7 +4178,7 @@
     },
     "v2:http:https://arxiv.org/abs/2507.02857": {
       "persist": true,
-      "timestamp": 1796838050.8091862,
+      "timestamp": 1797433662.6504357,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4192,7 +4192,7 @@
     },
     "v2:http:https://arxiv.org/abs/2507.06165": {
       "persist": true,
-      "timestamp": 1796838054.1696951,
+      "timestamp": 1797433665.25548,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4206,7 +4206,7 @@
     },
     "v2:http:https://arxiv.org/abs/2507.08772": {
       "persist": true,
-      "timestamp": 1796838051.7919624,
+      "timestamp": 1797433663.7707245,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4220,7 +4220,7 @@
     },
     "v2:http:https://arxiv.org/abs/2507.17745": {
       "persist": true,
-      "timestamp": 1796838056.2878594,
+      "timestamp": 1797433666.5972705,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4234,7 +4234,7 @@
     },
     "v2:http:https://arxiv.org/abs/2507.19058": {
       "persist": true,
-      "timestamp": 1796838055.054268,
+      "timestamp": 1797433665.8677452,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4248,7 +4248,7 @@
     },
     "v2:http:https://arxiv.org/abs/2507.21809": {
       "persist": true,
-      "timestamp": 1796838052.9664505,
+      "timestamp": 1797433664.1922977,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4262,7 +4262,7 @@
     },
     "v2:http:https://arxiv.org/abs/2508.02324": {
       "persist": true,
-      "timestamp": 1796838054.8383415,
+      "timestamp": 1797433665.6710913,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4276,7 +4276,7 @@
     },
     "v2:http:https://arxiv.org/abs/2508.11952": {
       "persist": true,
-      "timestamp": 1796838056.5296538,
+      "timestamp": 1797433666.729316,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4290,7 +4290,7 @@
     },
     "v2:http:https://arxiv.org/abs/2508.15169": {
       "persist": true,
-      "timestamp": 1796838053.8552427,
+      "timestamp": 1797433664.9832435,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4304,7 +4304,7 @@
     },
     "v2:http:https://arxiv.org/abs/2508.17832": {
       "persist": true,
-      "timestamp": 1796838052.5218222,
+      "timestamp": 1797433663.8613398,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4318,7 +4318,7 @@
     },
     "v2:http:https://arxiv.org/abs/2509.05263": {
       "persist": true,
-      "timestamp": 1796838053.56946,
+      "timestamp": 1797433664.8536048,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4332,7 +4332,7 @@
     },
     "v2:http:https://arxiv.org/abs/2509.14981": {
       "persist": true,
-      "timestamp": 1796838050.6063268,
+      "timestamp": 1797433662.463229,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4346,7 +4346,7 @@
     },
     "v2:http:https://arxiv.org/abs/2509.15249": {
       "persist": true,
-      "timestamp": 1796838050.9145238,
+      "timestamp": 1797433662.6705804,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4360,7 +4360,7 @@
     },
     "v2:http:https://arxiv.org/abs/2509.20414": {
       "persist": true,
-      "timestamp": 1796838055.1022873,
+      "timestamp": 1797433665.9663446,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4374,7 +4374,7 @@
     },
     "v2:http:https://arxiv.org/abs/2509.22281": {
       "persist": true,
-      "timestamp": 1796838053.80888,
+      "timestamp": 1797433664.9472923,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4388,7 +4388,7 @@
     },
     "v2:http:https://arxiv.org/abs/2509.23951": {
       "persist": true,
-      "timestamp": 1796838052.5915103,
+      "timestamp": 1797433663.9936302,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4402,7 +4402,7 @@
     },
     "v2:http:https://arxiv.org/abs/2509.25079": {
       "persist": true,
-      "timestamp": 1796838056.4091363,
+      "timestamp": 1797433666.6454804,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4416,7 +4416,7 @@
     },
     "v2:http:https://arxiv.org/abs/2510.02178": {
       "persist": true,
-      "timestamp": 1796838051.2381914,
+      "timestamp": 1797433663.0502398,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4430,7 +4430,7 @@
     },
     "v2:http:https://arxiv.org/abs/2510.13678": {
       "persist": true,
-      "timestamp": 1796838051.7153125,
+      "timestamp": 1797433663.7360737,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4444,7 +4444,7 @@
     },
     "v2:http:https://arxiv.org/abs/2510.14977": {
       "persist": true,
-      "timestamp": 1796838055.7144704,
+      "timestamp": 1797433666.2785494,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4458,7 +4458,7 @@
     },
     "v2:http:https://arxiv.org/abs/2510.23880": {
       "persist": true,
-      "timestamp": 1796838056.1528094,
+      "timestamp": 1797433666.4373362,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4472,7 +4472,7 @@
     },
     "v2:http:https://arxiv.org/abs/2510.26140": {
       "persist": true,
-      "timestamp": 1796838052.4042432,
+      "timestamp": 1797433663.7857084,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4486,7 +4486,7 @@
     },
     "v2:http:https://arxiv.org/abs/2511.18173": {
       "persist": true,
-      "timestamp": 1796838051.607003,
+      "timestamp": 1797433663.7015884,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4500,7 +4500,7 @@
     },
     "v2:http:https://arxiv.org/abs/2511.18870": {
       "persist": true,
-      "timestamp": 1796838052.5724125,
+      "timestamp": 1797433664.094722,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4514,7 +4514,7 @@
     },
     "v2:http:https://arxiv.org/abs/2511.22456": {
       "persist": true,
-      "timestamp": 1796838053.127442,
+      "timestamp": 1797433664.5019128,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4528,7 +4528,7 @@
     },
     "v2:http:https://arxiv.org/abs/2512.02012": {
       "persist": true,
-      "timestamp": 1796838053.0152085,
+      "timestamp": 1797433664.2992756,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4542,7 +4542,7 @@
     },
     "v2:http:https://arxiv.org/abs/2512.03052": {
       "persist": true,
-      "timestamp": 1796838053.5299704,
+      "timestamp": 1797433664.8636158,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4556,7 +4556,7 @@
     },
     "v2:http:https://arxiv.org/abs/2512.09164": {
       "persist": true,
-      "timestamp": 1796838057.2666817,
+      "timestamp": 1797433667.3036842,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4570,7 +4570,7 @@
     },
     "v2:http:https://arxiv.org/abs/2512.14614": {
       "persist": true,
-      "timestamp": 1796838052.9792926,
+      "timestamp": 1797433664.1910636,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4584,7 +4584,7 @@
     },
     "v2:http:https://arxiv.org/abs/2512.21185": {
       "persist": true,
-      "timestamp": 1796838056.3040955,
+      "timestamp": 1797433666.6142342,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4598,7 +4598,7 @@
     },
     "v2:http:https://arxiv.org/abs/2601.17124": {
       "persist": true,
-      "timestamp": 1796838050.3472712,
+      "timestamp": 1797433662.180658,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4612,7 +4612,7 @@
     },
     "v2:http:https://arxiv.org/abs/2601.19785": {
       "persist": true,
-      "timestamp": 1796838050.2839665,
+      "timestamp": 1797433662.1860142,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4626,7 +4626,7 @@
     },
     "v2:http:https://arxiv.org/abs/2602.01536": {
       "persist": true,
-      "timestamp": 1796838050.6791155,
+      "timestamp": 1797433662.4954312,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4640,7 +4640,7 @@
     },
     "v2:http:https://arxiv.org/abs/2602.04770": {
       "persist": true,
-      "timestamp": 1796838050.2827177,
+      "timestamp": 1797433662.1788776,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4654,7 +4654,7 @@
     },
     "v2:http:https://arxiv.org/abs/2602.06521": {
       "persist": true,
-      "timestamp": 1796838050.1411824,
+      "timestamp": 1797433662.0432327,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4668,7 +4668,7 @@
     },
     "v2:http:https://arxiv.org/abs/2602.12100": {
       "persist": true,
-      "timestamp": 1796838050.0566013,
+      "timestamp": 1797433661.9977977,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4682,7 +4682,7 @@
     },
     "v2:http:https://arxiv.org/abs/2602.17040": {
       "persist": true,
-      "timestamp": 1796838050.2267766,
+      "timestamp": 1797433662.0857656,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4696,7 +4696,7 @@
     },
     "v2:http:https://arxiv.org/abs/2602.24096": {
       "persist": true,
-      "timestamp": 1796838050.0780256,
+      "timestamp": 1797433662.0424147,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4710,7 +4710,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.14062": {
       "persist": true,
-      "timestamp": 1796838050.6673846,
+      "timestamp": 1797433662.4648592,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4724,7 +4724,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.14936": {
       "persist": true,
-      "timestamp": 1796838050.0455594,
+      "timestamp": 1797433662.007411,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4738,7 +4738,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.15279": {
       "persist": true,
-      "timestamp": 1796838050.0970383,
+      "timestamp": 1797433662.0455515,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4752,7 +4752,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.15478": {
       "persist": true,
-      "timestamp": 1796838050.6843097,
+      "timestamp": 1797433662.493891,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4766,7 +4766,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.16099": {
       "persist": true,
-      "timestamp": 1796838050.4625235,
+      "timestamp": 1797433662.3363194,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4780,7 +4780,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.16711": {
       "persist": true,
-      "timestamp": 1796838050.554778,
+      "timestamp": 1797433662.4107563,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4794,7 +4794,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.17652": {
       "persist": true,
-      "timestamp": 1796838050.0272486,
+      "timestamp": 1797433662.0028849,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4808,7 +4808,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.17965": {
       "persist": true,
-      "timestamp": 1796838050.3418763,
+      "timestamp": 1797433662.2784915,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4822,7 +4822,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.18627": {
       "persist": true,
-      "timestamp": 1796838050.038176,
+      "timestamp": 1797433662.0014684,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4836,7 +4836,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.19206": {
       "persist": true,
-      "timestamp": 1796838050.559004,
+      "timestamp": 1797433662.415249,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4850,7 +4850,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.19216": {
       "persist": true,
-      "timestamp": 1796838050.0958235,
+      "timestamp": 1797433662.051799,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4864,7 +4864,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.19222": {
       "persist": true,
-      "timestamp": 1796838050.6628747,
+      "timestamp": 1797433662.46185,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4878,7 +4878,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.19360": {
       "persist": true,
-      "timestamp": 1796838050.7922742,
+      "timestamp": 1797433662.611581,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4892,7 +4892,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.19598": {
       "persist": true,
-      "timestamp": 1796838050.186056,
+      "timestamp": 1797433662.08472,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4906,7 +4906,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.19675": {
       "persist": true,
-      "timestamp": 1796838050.1519804,
+      "timestamp": 1797433662.0490327,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4920,7 +4920,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.20192": {
       "persist": true,
-      "timestamp": 1796838050.413861,
+      "timestamp": 1797433662.2893958,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4934,7 +4934,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.20470": {
       "persist": true,
-      "timestamp": 1796838050.0365553,
+      "timestamp": 1797433662.0046265,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4948,7 +4948,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.20725": {
       "persist": true,
-      "timestamp": 1796838050.5536716,
+      "timestamp": 1797433662.416672,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4962,7 +4962,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.21136": {
       "persist": true,
-      "timestamp": 1796838050.4653192,
+      "timestamp": 1797433662.3245456,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4976,7 +4976,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.21295": {
       "persist": true,
-      "timestamp": 1796838050.6608348,
+      "timestamp": 1797433662.4671009,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -4990,7 +4990,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.21783": {
       "persist": true,
-      "timestamp": 1796838050.6150656,
+      "timestamp": 1797433662.405058,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5004,7 +5004,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.22041": {
       "persist": true,
-      "timestamp": 1796838050.1200693,
+      "timestamp": 1797433662.046911,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5018,7 +5018,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.22091": {
       "persist": true,
-      "timestamp": 1796838050.486219,
+      "timestamp": 1797433662.370392,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5032,7 +5032,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.22228": {
       "persist": true,
-      "timestamp": 1796838050.6290429,
+      "timestamp": 1797433662.4573035,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5046,7 +5046,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.22943": {
       "persist": true,
-      "timestamp": 1796838050.5988553,
+      "timestamp": 1797433662.4068904,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5060,7 +5060,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.22972": {
       "persist": true,
-      "timestamp": 1796838050.794357,
+      "timestamp": 1797433662.6155446,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5074,7 +5074,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.23140": {
       "persist": true,
-      "timestamp": 1796838050.0442517,
+      "timestamp": 1797433662.0179982,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5088,7 +5088,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.23376": {
       "persist": true,
-      "timestamp": 1796838050.007188,
+      "timestamp": 1797433662.0111687,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5102,7 +5102,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.23491": {
       "persist": true,
-      "timestamp": 1796838050.1778255,
+      "timestamp": 1797433662.0881505,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5116,7 +5116,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.23500": {
       "persist": true,
-      "timestamp": 1796838050.6831293,
+      "timestamp": 1797433662.4902644,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5130,7 +5130,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.23973": {
       "persist": true,
-      "timestamp": 1796838050.6138375,
+      "timestamp": 1797433662.4543545,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5144,7 +5144,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.24086": {
       "persist": true,
-      "timestamp": 1796838050.3985252,
+      "timestamp": 1797433662.2824602,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5158,7 +5158,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.24570": {
       "persist": true,
-      "timestamp": 1796838050.0474918,
+      "timestamp": 1797433661.9989426,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5172,7 +5172,7 @@
     },
     "v2:http:https://arxiv.org/abs/2603.24965": {
       "persist": true,
-      "timestamp": 1796838050.5565903,
+      "timestamp": 1797433662.4097586,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5186,7 +5186,7 @@
     },
     "v2:http:https://assembler3d.github.io": {
       "persist": true,
-      "timestamp": 1796838050.9433339,
+      "timestamp": 1797433662.7114804,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"68f0d8d2-2f2f\"",
@@ -5200,7 +5200,7 @@
     },
     "v2:http:https://bujiazi.github.io/bytheway.github.io/": {
       "persist": true,
-      "timestamp": 1796838051.5872936,
+      "timestamp": 1797433663.16444,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"6a755533-2bae\"",
@@ -5214,7 +5214,7 @@
     },
     "v2:http:https://dynamic-city.github.io/": {
       "persist": true,
-      "timestamp": 1796838052.4174695,
+      "timestamp": 1797433663.8128705,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"67c7f90f-4ae9\"",
@@ -5228,7 +5228,7 @@
     },
     "v2:http:https://freemty.github.io/project-prometheus/": {
       "persist": true,
-      "timestamp": 1796838055.0434656,
+      "timestamp": 1797433665.7343762,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"677393a1-5db0\"",
@@ -5242,7 +5242,7 @@
     },
     "v2:http:https://graphics.unizar.es/projects/PreciseCam2024": {
       "persist": true,
-      "timestamp": 1796838055.486209,
+      "timestamp": 1797433666.264628,
       "value": {
         "content_type": "text/html",
         "etag": "\"131a-65095aad75de5\"",
@@ -5256,7 +5256,7 @@
     },
     "v2:http:https://grisoon.github.io/DreamActor-M1/": {
       "persist": true,
-      "timestamp": 1796838051.4115076,
+      "timestamp": 1797433663.69382,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"685d032f-5956\"",
@@ -5270,7 +5270,7 @@
     },
     "v2:http:https://guyyariv.github.io/TTM/": {
       "persist": true,
-      "timestamp": 1796838056.019113,
+      "timestamp": 1797433666.4007235,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"67d1699c-80d0\"",
@@ -5284,7 +5284,7 @@
     },
     "v2:http:https://henghuiding.com/AnyI2V/": {
       "persist": true,
-      "timestamp": 1796838051.1928666,
+      "timestamp": 1797433663.0195217,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"6b02c970-3e27\"",
@@ -5298,7 +5298,7 @@
     },
     "v2:http:https://jinnmnm.github.io/Fuse3d.github.io/": {
       "persist": true,
-      "timestamp": 1796838050.3682222,
+      "timestamp": 1797433662.2232363,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"692fc853-30a8\"",
@@ -5312,7 +5312,7 @@
     },
     "v2:http:https://klingai.com/": {
       "persist": true,
-      "timestamp": 1796838054.743134,
+      "timestamp": 1797433665.5892625,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5326,10 +5326,10 @@
     },
     "v2:http:https://kovenyu.com/WonderWorld/": {
       "persist": true,
-      "timestamp": 1796838058.92153,
+      "timestamp": 1797433668.4671795,
       "value": {
         "content_type": "text/html; charset=UTF-8",
-        "etag": "\"bd5d4af7ea2566ef915b4e41675f15d1-ssl\"",
+        "etag": "\"14607c8228894482745b222a3dd0e123-ssl\"",
         "final_url": "https://kovenyu.com/wonderworld/",
         "last_modified": "",
         "reason": "",
@@ -5340,7 +5340,7 @@
     },
     "v2:http:https://lineargen.github.io/": {
       "persist": true,
-      "timestamp": 1796838053.7272952,
+      "timestamp": 1797433664.944382,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"695991d0-723b\"",
@@ -5354,7 +5354,7 @@
     },
     "v2:http:https://lizhihao6.github.io/Sparc3D": {
       "persist": true,
-      "timestamp": 1796838056.1876898,
+      "timestamp": 1797433666.5708475,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"684fabec-475b\"",
@@ -5368,7 +5368,7 @@
     },
     "v2:http:https://magicdrive-v2.github.io/": {
       "persist": true,
-      "timestamp": 1796838054.2368093,
+      "timestamp": 1797433665.590914,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"692ea426-51\"",
@@ -5382,7 +5382,7 @@
     },
     "v2:http:https://mesatask.github.io/": {
       "persist": true,
-      "timestamp": 1796838053.9656014,
+      "timestamp": 1797433665.0319521,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"68d9f36a-803d\"",
@@ -5396,7 +5396,7 @@
     },
     "v2:http:https://metadrivescape.github.io/papers_project/drivescapev1/index.html": {
       "persist": true,
-      "timestamp": 1796838051.530185,
+      "timestamp": 1797433663.1614091,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"68d8d09e-3668\"",
@@ -5410,7 +5410,7 @@
     },
     "v2:http:https://microsoft.github.io/TRELLIS/": {
       "persist": true,
-      "timestamp": 1796838056.6530533,
+      "timestamp": 1797433666.7890577,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"6a3e2a6f-3a9b\"",
@@ -5424,12 +5424,12 @@
     },
     "v2:http:https://nvlabs.github.io/Sana/": {
       "persist": true,
-      "timestamp": 1796838055.133225,
+      "timestamp": 1797433665.9063632,
       "value": {
         "content_type": "text/html; charset=utf-8",
-        "etag": "\"6b18fcfd-e5db\"",
+        "etag": "\"6b1b68a7-e5db\"",
         "final_url": "https://nvlabs.github.io/Sana/",
-        "last_modified": "Wed, 09 Dec 2026 07:02:21 GMT",
+        "last_modified": "Fri, 11 Dec 2026 03:06:15 GMT",
         "reason": "",
         "state": "ok",
         "status": 200,
@@ -5438,7 +5438,7 @@
     },
     "v2:http:https://omnihuman-lab.github.io/": {
       "persist": true,
-      "timestamp": 1796838054.3200588,
+      "timestamp": 1797433665.3156826,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"68c28b43-2f46\"",
@@ -5452,7 +5452,7 @@
     },
     "v2:http:https://openaccess.thecvf.com/content/CVPR2025/html/Bu_ByTheWay_Boost_Your_Text-to-Video_Generation_Model_to_Higher_Quality_in_CVPR_2025_paper.html": {
       "persist": true,
-      "timestamp": 1796838050.9952297,
+      "timestamp": 1797433662.6862135,
       "value": {
         "content_type": "text/html; charset=UTF-8",
         "etag": "\"1ad5-63a77fd2a30cd\"",
@@ -5466,7 +5466,7 @@
     },
     "v2:http:https://openaccess.thecvf.com/content/CVPR2025/html/Yu_WonderWorld_Interactive_3D_Scene_Generation_from_a_Single_Image_CVPR_2025_paper.html": {
       "persist": true,
-      "timestamp": 1796838057.183779,
+      "timestamp": 1797433667.3193192,
       "value": {
         "content_type": "text/html; charset=UTF-8",
         "etag": "\"17f6-63a77fd302c18\"",
@@ -5480,7 +5480,7 @@
     },
     "v2:http:https://openreview.net/forum?id=amDkNPVWcn": {
       "persist": true,
-      "timestamp": 1796838052.3945243,
+      "timestamp": 1797433663.7918043,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5494,7 +5494,7 @@
     },
     "v2:http:https://openreview.net/forum?id=lTrrnNdkOX": {
       "persist": true,
-      "timestamp": 1796838056.2173204,
+      "timestamp": 1797433666.1730783,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "",
@@ -5508,7 +5508,7 @@
     },
     "v2:http:https://pku-yuangroup.github.io/ConsisID/": {
       "persist": true,
-      "timestamp": 1796838051.567507,
+      "timestamp": 1797433663.1536334,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"69ddb3cb-12c91\"",
@@ -5522,7 +5522,7 @@
     },
     "v2:http:https://primitiveanything.github.io": {
       "persist": true,
-      "timestamp": 1796838054.8980782,
+      "timestamp": 1797433665.6916873,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"681c09a5-3089\"",
@@ -5536,12 +5536,12 @@
     },
     "v2:http:https://pyramid-flow.github.io/": {
       "persist": true,
-      "timestamp": 1796838054.913834,
+      "timestamp": 1797433665.7923691,
       "value": {
         "content_type": "text/html; charset=utf-8",
-        "etag": "\"67095a1e-443b\"",
+        "etag": "\"67095a1d-443b\"",
         "final_url": "https://pyramid-flow.github.io/",
-        "last_modified": "Fri, 11 Oct 2024 17:02:22 GMT",
+        "last_modified": "Fri, 11 Oct 2024 17:02:21 GMT",
         "reason": "",
         "state": "ok",
         "status": 200,
@@ -5550,7 +5550,7 @@
     },
     "v2:http:https://research.nvidia.com/labs/sil/projects/diffusion-harmonizer/": {
       "persist": true,
-      "timestamp": 1796838050.3290844,
+      "timestamp": 1797433662.1267464,
       "value": {
         "content_type": "text/html",
         "etag": "W/\"05e5f919fc8d8f1bc2d644303a3c4faf\"",
@@ -5564,7 +5564,7 @@
     },
     "v2:http:https://scene-weaver.github.io/": {
       "persist": true,
-      "timestamp": 1796838055.2786303,
+      "timestamp": 1797433666.076997,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"68fda419-647e\"",
@@ -5578,7 +5578,7 @@
     },
     "v2:http:https://seaweed.video/": {
       "persist": true,
-      "timestamp": 1796838056.8577602,
+      "timestamp": 1797433667.5684822,
       "value": {
         "content_type": "text/html",
         "etag": "",
@@ -5592,7 +5592,7 @@
     },
     "v2:http:https://seed.bytedance.com/blog/seedream-3-0-%E6%96%87%E7%94%9F%E5%9B%BE%E6%A8%A1%E5%9E%8B%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A%E5%8F%91%E5%B8%83": {
       "persist": true,
-      "timestamp": 1796838058.5149229,
+      "timestamp": 1797433668.965263,
       "value": {
         "content_type": "text/html; charset=UTF-8",
         "etag": "",
@@ -5606,7 +5606,7 @@
     },
     "v2:http:https://seed.bytedance.com/en/seedance": {
       "persist": true,
-      "timestamp": 1796838058.025796,
+      "timestamp": 1797433668.373815,
       "value": {
         "content_type": "text/html; charset=UTF-8",
         "etag": "",
@@ -5620,7 +5620,7 @@
     },
     "v2:http:https://wonder-free.github.io/": {
       "persist": true,
-      "timestamp": 1796838057.1816537,
+      "timestamp": 1797433667.2540836,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"685df614-5b71\"",
@@ -5634,7 +5634,7 @@
     },
     "v2:http:https://wonderzoom.github.io/": {
       "persist": true,
-      "timestamp": 1796838057.6095548,
+      "timestamp": 1797433667.5191104,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"69688db2-195be\"",
@@ -5648,12 +5648,12 @@
     },
     "v2:http:https://www.nvidia.com/en-us/ai/cosmos/": {
       "persist": true,
-      "timestamp": 1796838052.3877547,
+      "timestamp": 1797433663.6773174,
       "value": {
         "content_type": "text/html; charset=UTF-8",
-        "etag": "\"77a9c-662314d7c2b5e\"",
+        "etag": "\"77a9c-66293321196da\"",
         "final_url": "https://www.nvidia.com/en-us/ai/cosmos/",
-        "last_modified": "Wed, 09 Dec 2026 10:55:53 GMT",
+        "last_modified": "Mon, 14 Dec 2026 07:43:19 GMT",
         "reason": "",
         "state": "ok",
         "status": 200,
@@ -5662,7 +5662,7 @@
     },
     "v2:http:https://xiac20.github.io/ScenePainter/": {
       "persist": true,
-      "timestamp": 1796838055.2234867,
+      "timestamp": 1797433665.9861376,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"6a27a774-5310\"",
@@ -5676,7 +5676,7 @@
     },
     "v2:http:https://xiaomi-research.github.io/cogen/": {
       "persist": true,
-      "timestamp": 1796838051.0650377,
+      "timestamp": 1797433662.7669766,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"67ecb293-3479\"",
@@ -5690,7 +5690,7 @@
     },
     "v2:http:https://zhw-zhang.github.io/MotionPro-page/": {
       "persist": true,
-      "timestamp": 1796838054.079052,
+      "timestamp": 1797433665.0976226,
       "value": {
         "content_type": "text/html; charset=utf-8",
         "etag": "\"6835d07a-5da4\"",
@@ -5703,7 +5703,7 @@
       }
     }
   },
-  "generated_at": "2026-12-09 17:41:02 UTC",
+  "generated_at": "2026-12-16 15:07:48 UTC",
   "ttl_hours": 24.0,
   "version": 2
 }

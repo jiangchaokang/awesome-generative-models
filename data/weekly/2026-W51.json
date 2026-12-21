@@ -1,0 +1,21 @@
+{
+  "week": "2026-W51",
+  "window": {
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "tz": "UTC"
+  },
+  "generated_at": "2026-12-21T08:04:37Z",
+  "status": "empty",
+  "pick_of_the_week_id": null,
+  "empty_tracks": [
+    "image-2d",
+    "video",
+    "3d-object",
+    "3d-scene",
+    "4d-world"
+  ],
+  "items": [],
+  "honorable_mentions": [],
+  "notes": "Evaluated 128 candidate(s) in 2026-12-14..2026-12-20 UTC; 0 passed hard gates H1-H8, 18 pending affiliation verification. No candidate cleared the ≥75 Top Pick threshold; tracks are not padded."
+}

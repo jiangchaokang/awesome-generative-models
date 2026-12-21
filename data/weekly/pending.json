@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T16:35:47Z",
+  "updated_at": "2026-12-21T08:04:37Z",
   "max_retry_weeks": 2,
   "entries": [
     {
@@ -360,6 +360,168 @@
       "published_date": "2026-12-11",
       "first_seen_at": "2026-12-14T16:35:47Z",
       "last_checked_at": "2026-12-14T16:35:47Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.21694",
+      "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+      "published_date": "2026-12-14",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.22924",
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "published_date": "2026-12-14",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.27258",
+      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
+      "published_date": "2026-12-16",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.27478",
+      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
+      "published_date": "2026-12-16",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.28528",
+      "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.28590",
+      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.28870",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.28983",
+      "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.29130",
+      "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.29445",
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.29449",
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.29558",
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "published_date": "2026-12-17",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.29952",
+      "title": "EnactPhys: Executing Evolving Physical Processes in Video Diffusion",
+      "published_date": "2026-12-18",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.30011",
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "published_date": "2026-12-18",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.30448",
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "published_date": "2026-12-18",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.30935",
+      "title": "EMDiT: A Multimodal Diffusion Transformer for Unified EEG Decoding",
+      "published_date": "2026-12-18",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
+      "retries": 0,
+      "reason_code": "H4_AFFILIATION_UNVERIFIED"
+    },
+    {
+      "arxiv_id": "2612.31059",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "published_date": "2026-12-18",
+      "first_seen_at": "2026-12-21T08:04:37Z",
+      "last_checked_at": "2026-12-21T08:04:37Z",
       "retries": 0,
       "reason_code": "H4_AFFILIATION_UNVERIFIED"
     }

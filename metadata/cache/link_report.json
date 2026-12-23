@@ -229,7 +229,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-07-31T13:58:55Z",
       "reason": "",
-      "stars": 26110,
+      "stars": 26114,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -304,7 +304,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-06-23T13:12:44Z",
       "reason": "",
-      "stars": 3320,
+      "stars": 3322,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -757,7 +757,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2024-10-31T01:20:19Z",
       "reason": "",
-      "stars": 1943,
+      "stars": 1944,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -883,7 +883,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-02-10T07:37:37Z",
       "reason": "",
-      "stars": 8540,
+      "stars": 8561,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -950,9 +950,9 @@
   "10-image-2d/sana (image_2d.jsonl:56)": {
     "homepage": {
       "content_type": "text/html; charset=utf-8",
-      "etag": "\"6b1b68a7-e5db\"",
+      "etag": "\"6b23ea50-e5db\"",
       "final_url": "https://nvlabs.github.io/Sana/",
-      "last_modified": "Fri, 11 Dec 2026 03:06:15 GMT",
+      "last_modified": "Thu, 17 Dec 2026 13:57:36 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -1007,9 +1007,9 @@
       "homepage": "https://nvlabs.github.io/Sana/docs/",
       "last_modified": "",
       "license": "Apache-2.0",
-      "pushed_at": "2026-12-11T03:05:46Z",
+      "pushed_at": "2026-12-22T04:54:35Z",
       "reason": "",
-      "stars": 10042,
+      "stars": 10060,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1361,9 +1361,9 @@
   "20-video/anyi2v (video.jsonl:28)": {
     "homepage": {
       "content_type": "text/html; charset=utf-8",
-      "etag": "\"6b02c970-3e27\"",
+      "etag": "\"6b26296f-3e27\"",
       "final_url": "https://henghuiding.com/AnyI2V/",
-      "last_modified": "Sun, 22 Nov 2026 10:52:32 GMT",
+      "last_modified": "Sat, 19 Dec 2026 06:51:27 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -1525,7 +1525,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-11-04T11:19:04Z",
       "reason": "",
-      "stars": 13385,
+      "stars": 13420,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1813,7 +1813,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-10-08T08:57:37Z",
       "reason": "",
-      "stars": 12911,
+      "stars": 12963,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1852,7 +1852,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-04-10T06:14:59Z",
       "reason": "",
-      "stars": 4635,
+      "stars": 4646,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -1875,7 +1875,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-04-07T06:13:09Z",
       "reason": "",
-      "stars": 1860,
+      "stars": 1865,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2410,7 +2410,7 @@
       "license": "MIT",
       "pushed_at": "2025-03-17T03:26:54Z",
       "reason": "",
-      "stars": 3188,
+      "stars": 3187,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2572,7 +2572,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-10-17T05:46:57Z",
       "reason": "",
-      "stars": 4101,
+      "stars": 4106,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2665,7 +2665,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2026-03-05T09:38:07Z",
       "reason": "",
-      "stars": 17662,
+      "stars": 17784,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -2902,7 +2902,7 @@
       "license": "AGPL-3.0",
       "pushed_at": "2024-12-09T05:41:15Z",
       "reason": "",
-      "stars": 651,
+      "stars": 652,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3049,7 +3049,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2025-10-28T09:58:12Z",
       "reason": "",
-      "stars": 15886,
+      "stars": 16051,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3072,7 +3072,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2025-10-17T10:10:07Z",
       "reason": "",
-      "stars": 4763,
+      "stars": 4838,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3127,9 +3127,9 @@
       "homepage": "",
       "last_modified": "",
       "license": "BSD-3-Clause",
-      "pushed_at": "2025-07-25T03:18:07Z",
+      "pushed_at": "2026-12-22T08:35:48Z",
       "reason": "",
-      "stars": 196,
+      "stars": 197,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3168,7 +3168,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-01-03T09:09:13Z",
       "reason": "",
-      "stars": 4656,
+      "stars": 4685,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3513,7 +3513,7 @@
       "license": "",
       "pushed_at": "2025-06-16T05:29:19Z",
       "reason": "",
-      "stars": 1366,
+      "stars": 1367,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3660,7 +3660,7 @@
       "license": "MIT",
       "pushed_at": "2026-10-27T05:03:08Z",
       "reason": "",
-      "stars": 14580,
+      "stars": 14668,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -3699,7 +3699,7 @@
       "license": "MIT",
       "pushed_at": "2026-06-04T07:11:09Z",
       "reason": "",
-      "stars": 7692,
+      "stars": 7763,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -4943,7 +4943,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-04-15T17:27:25Z",
       "reason": "",
-      "stars": 3027,
+      "stars": 3051,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -4956,9 +4956,9 @@
   "50-4d-dynamic-scene-world/hunyuanworld-voyager (world_4d.jsonl:11)": {
     "homepage": {
       "content_type": "text/html",
-      "etag": "\"919055d19c16e6b3cebc74e8a9df72df\"",
+      "etag": "\"937e1ecfb1957ec70c79ebb8a465b472\"",
       "final_url": "https://3d-models.hunyuan.tencent.com/world/",
-      "last_modified": "Tue, 15 Sep 2026 10:29:10 GMT",
+      "last_modified": "Mon, 21 Dec 2026 06:35:11 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -4997,7 +4997,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-11-25T06:01:05Z",
       "reason": "",
-      "stars": 1618,
+      "stars": 1632,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5010,9 +5010,9 @@
   "50-4d-dynamic-scene-world/hy-worldplay (world_4d.jsonl:19)": {
     "homepage": {
       "content_type": "text/html",
-      "etag": "\"919055d19c16e6b3cebc74e8a9df72df\"",
+      "etag": "\"937e1ecfb1957ec70c79ebb8a465b472\"",
       "final_url": "https://3d-models.hunyuan.tencent.com/world/",
-      "last_modified": "Tue, 15 Sep 2026 10:29:10 GMT",
+      "last_modified": "Mon, 21 Dec 2026 06:35:11 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -5051,7 +5051,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2026-11-25T05:55:53Z",
       "reason": "",
-      "stars": 1649,
+      "stars": 1650,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5090,7 +5090,7 @@
       "license": "MIT",
       "pushed_at": "2026-10-29T02:26:29Z",
       "reason": "",
-      "stars": 3060,
+      "stars": 3089,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5103,9 +5103,9 @@
   "50-4d-dynamic-scene-world/nvidia-cosmos (world_4d.jsonl:20)": {
     "homepage": {
       "content_type": "text/html; charset=UTF-8",
-      "etag": "\"77a9c-66293321196da\"",
+      "etag": "\"77a9c-6633a189b1dea\"",
       "final_url": "https://www.nvidia.com/en-us/ai/cosmos/",
-      "last_modified": "Mon, 14 Dec 2026 07:43:19 GMT",
+      "last_modified": "Tue, 22 Dec 2026 14:50:32 GMT",
       "reason": "",
       "state": "ok",
       "status": 200,
@@ -5142,9 +5142,9 @@
       "homepage": "https://www.nvidia.com/en-us/ai/cosmos/",
       "last_modified": "",
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-16T10:43:16Z",
+      "pushed_at": "2026-12-23T03:24:42Z",
       "reason": "",
-      "stars": 12620,
+      "stars": 12693,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5258,7 +5258,7 @@
       "license": "NOASSERTION",
       "pushed_at": "2025-10-23T04:29:20Z",
       "reason": "",
-      "stars": 1125,
+      "stars": 1127,
       "state": "ok",
       "status": 200,
       "title": ""
@@ -5297,7 +5297,7 @@
       "license": "Apache-2.0",
       "pushed_at": "2025-12-31T15:00:36Z",
       "reason": "",
-      "stars": 116,
+      "stars": 117,
       "state": "ok",
       "status": 200,
       "title": ""
